@@ -349,7 +349,6 @@ void GlobalShortcutsPortal::ConfigureShortcuts(const QDBusObjectPath &session_ha
     job->start();
 }
 
-
 GlobalShortcutsSession::GlobalShortcutsSession(QObject *parent, const QString &appId, const QString &path)
     : Session(parent, appId, path)
     , m_token(path.mid(path.lastIndexOf(u'/') + 1))
@@ -444,7 +443,7 @@ void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
         shortcutInfosByName.remove(shortcut.id);
     }
 
-           // We can forget the shortcuts that aren't around anymore
+    // We can forget the shortcuts that aren't around anymore
     while (!shortcutInfosByName.isEmpty()) {
         const QString shortcutName = shortcutInfosByName.begin().key();
         auto it = m_shortcuts.find(shortcutName);
@@ -502,9 +501,9 @@ Shortcuts GlobalShortcutsSession::shortcutDescriptions() const
 
         ret.append({key,
                     QVariantMap{
-                                {QStringLiteral("description"), action->text()},
-                                {QStringLiteral("trigger_description"), triggers.join(i18n(", "))},
-                                }});
+                        {QStringLiteral("description"), action->text()},
+                        {QStringLiteral("trigger_description"), triggers.join(i18n(", "))},
+                    }});
     }
     Q_ASSERT(ret.size() == static_cast<qsizetype>(m_shortcuts.size()));
     return ret;
