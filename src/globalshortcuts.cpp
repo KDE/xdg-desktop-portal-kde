@@ -44,6 +44,9 @@ class ShortcutsModel : public QAbstractListModel
 public:
     enum Roles {
         KeySequence = Qt::UserRole,
+        Momentary,
+        PassThroughKeyEventAllowed,
+        PassThroughKeyEvent,
         GlobalConflict,
         StandardConflict,
         InternalConflict,
@@ -69,6 +72,9 @@ public:
     {
         return {{Qt::DisplayRole, "display"},
                 {Roles::KeySequence, "keySequence"},
+                {Roles::Momentary, "momentary"},
+                {Roles::PassThroughKeyEventAllowed, "passThroughKeyEventAllowed"},
+                {Roles::PassThroughKeyEvent, "passThroughKeyEvent"},
                 {Roles::GlobalConflict, "globalConflict"},
                 {Roles::StandardConflict, "standardConflict"},
                 {Roles::InternalConflict, "internalConflict"},
@@ -89,6 +95,12 @@ public:
             return shortcut.description;
         case Roles::KeySequence:
             return shortcut.keySequence;
+        case Roles::Momentary:
+            return shortcut.momentary;
+        case Roles::PassThroughKeyEventAllowed:
+            return shortcut.passThroughKeyEventAllowed;
+        case Roles::PassThroughKeyEvent:
+            return shortcut.passThroughKeyEvent;
         case Roles::GlobalConflict:
             return m_globalConflicts.at(index.row());
         case Roles::StandardConflict:
@@ -145,6 +157,10 @@ public:
                 Q_EMIT hasGlobalConflictChanged();
                 Q_EMIT hasInternalConflictChanged();
                 return true;
+            }
+            if (role == Roles::PassThroughKeyEvent) {
+                m_shortcuts[index.row()].passThroughKeyEvent = value.toBool();
+                Q_EMIT dataChanged(index, index, {Roles::PassThroughKeyEvent});
             }
         }
         return false;
@@ -281,7 +297,10 @@ void GlobalShortcutsPortal::BindShortcuts(const QDBusObjectPath &handle,
         return ShortcutInfo{.id = shortcut.first,
                             .description = shortcut.second.value(u"description"_s).toString(),
                             .keySequence = preferredKeySequence,
-                            .preferredKeySequence = preferredKeySequence};
+                            .preferredKeySequence = preferredKeySequence,
+                            .momentary = shortcut.second.value(u"momentary"_s).toBool(),
+                            .passThroughKeyEventAllowed = shortcut.second.value(u"momentary"_s).toBool()
+                                || (!preferredKeySequence.isEmpty() && preferredKeySequence[0].keyboardModifiers() == Qt::NoModifier)};
     };
 
     QList<ShortcutInfo> newShortcutInfos;
@@ -438,6 +457,10 @@ void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
         action->setProperty("componentDisplayName", app.isEmpty() ? componentName() : app);
         action->setObjectName(shortcut.id);
         action->setText(shortcut.description);
+        action->setProperty("momentary", shortcut.momentary);
+        if (shortcut.passThroughKeyEvent) {
+            action->setProperty("passThroughKeyEvent", true);
+        }
         const auto itShortcut = shortcutInfosByName.constFind(shortcut.id);
         if (itShortcut != shortcutInfosByName.constEnd()) {
             action->setShortcuts(itShortcut->keys());

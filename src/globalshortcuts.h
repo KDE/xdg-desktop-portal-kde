@@ -20,11 +20,16 @@ struct ShortcutInfo {
     Q_PROPERTY(QString id MEMBER id)
     Q_PROPERTY(QString description MEMBER description)
     Q_PROPERTY(QKeySequence keySequence MEMBER keySequence)
+    Q_PROPERTY(bool momentary MEMBER momentary)
+    Q_PROPERTY(bool passThroughKeyEvent MEMBER passThroughKeyEvent)
 public:
     QString id;
     QString description;
     QKeySequence keySequence;
     QKeySequence preferredKeySequence;
+    bool momentary = false;
+    bool passThroughKeyEventAllowed = false;
+    bool passThroughKeyEvent = false;
 };
 
 class GlobalShortcutsSession : public Session

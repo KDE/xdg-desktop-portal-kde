@@ -54,31 +54,44 @@ PortalDialog {
                 width: ListView.view.width
                 hoverEnabled: false
                 down: false
-                contentItem: RowLayout {
-                    spacing: Kirigami.Units.smallSpacing
-                    Kirigami.TitleSubtitle {
-                        Layout.fillWidth: true
-                        title: delegate.model.display
-                        font: delegate.font
-                    }
-                    Kirigami.Icon {
-                        id: conflictIcon
-                        visible: delegate.model.globalConflict || delegate.model.standardConflict || delegate.model.internalConflict
-                        source: "data-warning"
-                        QQC2.ToolTip.text:  delegate.model.conflictText ?? ""
-                        QQC2.ToolTip.visible: hoverHandler.hovered
-                        HoverHandler {
-                            id: hoverHandler
+                contentItem: ColumnLayout {
+                    RowLayout {
+                        spacing: Kirigami.Units.smallSpacing
+                        Kirigami.TitleSubtitle {
+                            Layout.fillWidth: true
+                            title: delegate.model.display
+                            font: delegate.font
+                        }
+                        Kirigami.Icon {
+                            id: conflictIcon
+                            visible: delegate.model.globalConflict || delegate.model.standardConflict || delegate.model.internalConflict
+                            source: "data-warning"
+                            QQC2.ToolTip.text:  delegate.model.conflictText ?? ""
+                            QQC2.ToolTip.visible: hoverHandler.hovered
+                            HoverHandler {
+                                id: hoverHandler
+                            }
+                        }
+                        KQC.KeySequenceItem {
+                            id: keySequenceItem
+                            Layout.alignment: Qt.AlignRight
+                            patterns: delegate.model.momentary
+                                ? (KQC.ShortcutPattern.Modifier | KQC.ShortcutPattern.ModifierAndKey | KQC.ShortcutPattern.Key)
+                                : (KQC.ShortcutPattern.Modifier | KQC.ShortcutPattern.ModifierAndKey)
+                            showCancelButton: true
+                            keySequence: delegate.model.keySequence
+                            onKeySequenceModified: {
+                                delegate.model.keySequence = keySequence
+                            }
                         }
                     }
-                    KQC.KeySequenceItem {
-                        id: keySequenceItem
-                        Layout.alignment: Qt.AlignRight
-                        patterns: KQC.ShortcutPattern.Modifier |  KQC.ShortcutPattern.ModifierAndKey
-                        showCancelButton: true
-                        keySequence: delegate.model.keySequence
-                        onKeySequenceModified: {
-                            delegate.model.keySequence = keySequence
+                    QQC2.CheckBox {
+                        Layout.fillWidth: true
+                        visible: delegate.model.passThroughKeyEventAllowed
+                        text: KI18n.i18nc("@option:check", "In addition, let the system handle the key press as usual")
+                        checked: delegate.model.passThroughKeyEvent
+                        onToggled: {
+                            delegate.model.passThroughKeyEvent = checked
                         }
                     }
                 }
