@@ -32,8 +32,6 @@
 
 #include <ranges>
 
-using namespace Qt::StringLiterals;
-
 Q_LOGGING_CATEGORY(XdgDesktopPortalKdeGlobalShortcuts, "xdp-kde-GlobalShortcuts")
 
 using namespace Qt::StringLiterals;
@@ -376,26 +374,12 @@ GlobalShortcutsSession::GlobalShortcutsSession(QObject *parent, const QString &a
                     }
                 }
             });
-    connect(m_component,
-            &KGlobalAccelComponentInterface::globalShortcutPressed,
-            this,
-            [this](const QString &componentUnique, const QString &actionUnique, qlonglong timestamp) {
-                if (componentUnique != componentName()) {
-                    return;
-                }
-
-                Q_EMIT shortcutActivated(actionUnique, timestamp);
-            });
-    connect(m_component,
-            &KGlobalAccelComponentInterface::globalShortcutReleased,
-            this,
-            [this](const QString &componentUnique, const QString &actionUnique, qlonglong timestamp) {
-                if (componentUnique != componentName()) {
-                    return;
-                }
-
-                Q_EMIT shortcutDeactivated(actionUnique, timestamp);
-            });
+    connect(m_component, &KGlobalAccelComponentInterface::pressed, this, [this](const QString &actionUnique, const QVariantMap &info) {
+        Q_EMIT shortcutActivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
+    });
+    connect(m_component, &KGlobalAccelComponentInterface::released, this, [this](const QString &actionUnique, const QVariantMap &info) {
+        Q_EMIT shortcutDeactivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
+    });
 }
 
 GlobalShortcutsSession::~GlobalShortcutsSession() = default;
