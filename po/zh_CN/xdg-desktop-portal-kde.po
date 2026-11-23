@@ -94,12 +94,10 @@ msgid "%1<nl/><emphasis>Last used app for this file type</emphasis>"
 msgstr "%1<nl/><emphasis>上次打开此文件类型的应用</emphasis>"
 
 #: src/AppChooserDialog.qml:202
-#, fuzzy, kde-kuit-format
-#| msgctxt "%1 is a number of elided icon entries"
-#| msgid "+%1"
+#, kde-kuit-format
 msgctxt "@info"
 msgid "%1"
-msgstr "+%1"
+msgstr "%1"
 
 #: src/AppChooserDialog.qml:222
 #, kde-kuit-format
@@ -245,15 +243,13 @@ msgid "Cancel"
 msgstr "取消"
 
 #: src/filechooser.cpp:374
-#, fuzzy, kde-format
-#| msgid "Select Folder"
+#, kde-format
 msgctxt "@title:window"
 msgid "Select Folder"
 msgstr "选择文件夹"
 
 #: src/filechooser.cpp:376 src/filechooser.cpp:528
-#, fuzzy, kde-format
-#| msgid "Save File"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save File"
 msgstr "保存文件"
@@ -1122,9 +1118,3 @@ msgstr "拒绝"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "启动屏幕录像失败"
-
-#~ msgid "Open File"
-#~ msgstr "打开文件"
-
-#~ msgid "Remote desktop"
-#~ msgstr "远程桌面"
