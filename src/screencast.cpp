@@ -147,23 +147,6 @@ uint ScreenCastPortal::CreateSession(const QDBusObjectPath &handle,
     qCDebug(XdgDesktopPortalKdeScreenCast) << "    app_id: " << app_id;
     qCDebug(XdgDesktopPortalKdeScreenCast) << "    options: " << options;
 
-    if (!WaylandIntegration::isStreamingAvailable()) {
-        qCWarning(XdgDesktopPortalKdeScreenCast) << "zkde_screencast_unstable_v1 does not seem to be available";
-        auto appName = Utils::applicationName(app_id);
-        Utils::warnNoStreaming({
-            .title = i18nc("@title:window", "Screen Sharing Not Available"),
-            .genericText = xi18nc("@info",
-                                  "The application <application>%1</application> tried to start a screen sharing session but screen sharing is not available "
-                                  "on this system. Please ensure you are running a Wayland session with a compatible window manager such as KWin.",
-                                  appName),
-            .x11Text = xi18nc("@info",
-                              "The application <application>%1</application> tried to start a screen sharing session but screen sharing is not available in "
-                              "X11 sessions. Please switch to a Wayland session and try again.",
-                              appName),
-        });
-        return PortalResponse::OtherError;
-    }
-
     Session *session = new ScreenCastSession(this, app_id, session_handle.path());
 
     if (!session->isValid()) {
@@ -192,6 +175,23 @@ uint ScreenCastPortal::SelectSources(const QDBusObjectPath &handle,
 
     if (!session) {
         qCWarning(XdgDesktopPortalKdeScreenCast) << "Tried to select sources on non-existing session " << session_handle.path();
+        return PortalResponse::OtherError;
+    }
+
+    if (!WaylandIntegration::isStreamingAvailable()) {
+        qCWarning(XdgDesktopPortalKdeScreenCast) << "zkde_screencast_unstable_v1 does not seem to be available";
+        auto appName = Utils::applicationName(app_id);
+        Utils::warnNoStreaming({
+            .title = i18nc("@title:window", "Screen Sharing Not Available"),
+            .genericText = xi18nc("@info",
+                                  "The application <application>%1</application> tried to start a screen sharing session but screen sharing is not available "
+                                  "on this system. Please ensure you are running a Wayland session with a compatible window manager such as KWin.",
+                                  appName),
+            .x11Text = xi18nc("@info",
+                              "The application <application>%1</application> tried to start a screen sharing session but screen sharing is not available in "
+                              "X11 sessions. Please switch to a Wayland session and try again.",
+                              appName),
+        });
         return PortalResponse::OtherError;
     }
 
