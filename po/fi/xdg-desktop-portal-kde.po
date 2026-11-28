@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-10-29 18:24+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -591,56 +591,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "Napsauta vasemmalla ja vedä"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "Etätyöpöytä ei ole käytettävissä"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"Sovellus <application>%1</application> yritti käynnistää "
-"etätyöpöytäistunnon, mutta etätyöpöytä ei ole käytettävissä tässä "
-"järjestelmässä. Varmista, että olet Wayland-istunnossa ja ikkunointiohjelma "
-"on yhteensopiva, esim. KWin."
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"Sovellus <application>%1</application> yritti käynnistää "
-"etätyöpöytäistunnon, mutta etätyöpöytä ei ole käytettävissä X11-istunnoissa. "
-"Vaihda Wayland-istuntoon ja yritä uudelleen."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "Virtuaaliulostulo"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "Virtuaaliulostulo (jaettu sovelluksen %1 kanssa)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "Etähallinta aloitettu"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -756,13 +724,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "Kiellä"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "Näytönjako ei ole käytettävissä"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -775,7 +743,7 @@ msgstr ""
 "mutta näytönjako ei ole käytettävissä tässä järjestelmässä. Varmista, että "
 "olet Wayland-istunnossa ja ikkunointiohjelma on yhteensopiva, esim. KWin."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1151,6 +1119,32 @@ msgstr "Kiellä"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Näytöntoiston käynnistäminen epäonnistui"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "Etätyöpöytä ei ole käytettävissä"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "Sovellus <application>%1</application> yritti käynnistää "
+#~ "etätyöpöytäistunnon, mutta etätyöpöytä ei ole käytettävissä tässä "
+#~ "järjestelmässä. Varmista, että olet Wayland-istunnossa ja "
+#~ "ikkunointiohjelma on yhteensopiva, esim. KWin."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "Sovellus <application>%1</application> yritti käynnistää "
+#~ "etätyöpöytäistunnon, mutta etätyöpöytä ei ole käytettävissä X11-"
+#~ "istunnoissa. Vaihda Wayland-istuntoon ja yritä uudelleen."
 
 #~ msgid "Open File"
 #~ msgstr "Avaa tiedosto"

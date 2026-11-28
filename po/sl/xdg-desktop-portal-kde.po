@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-08-28 07:19+0200\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -601,56 +601,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "Lev klik in poteg"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "Oddaljeno namizje ni na voljo"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"Aplikacija <application>%1</application> je poskušala zagnati sejo "
-"oddaljenega namizja, vendar oddaljeno namizje v tem sistemu ni na voljo. "
-"Prepričajte se, da izvajate sejo Wayland z združljivim upravljalnikom oken, "
-"kot je KWin."
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"Aplikacija <application>%1</application> je poskušala zagnati sejo "
-"oddaljenega namizja, vendar oddaljeno namizje ni na voljo v sejah X11. "
-"Preklopite na sejo Wayland in poskusite znova."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "Navidezni izhod"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "Navidezni izhod (deljeno z %1)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "Daljinski nadzor zagnan"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -767,13 +735,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "Zavrni"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "Deljenje zaslonov ni na voljo"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -786,7 +754,7 @@ msgstr ""
 "zaslona, ​​vendar deljenje zaslona v tem sistemu ni na voljo. Prepričajte se, "
 "da izvajate sejo Wayland z združljivim upravljalnikom oken, kot je KWin."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1169,6 +1137,32 @@ msgstr "Zavrni"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Zagon video zajemanja zaslona ni uspel"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "Oddaljeno namizje ni na voljo"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "Aplikacija <application>%1</application> je poskušala zagnati sejo "
+#~ "oddaljenega namizja, vendar oddaljeno namizje v tem sistemu ni na voljo. "
+#~ "Prepričajte se, da izvajate sejo Wayland z združljivim upravljalnikom "
+#~ "oken, kot je KWin."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "Aplikacija <application>%1</application> je poskušala zagnati sejo "
+#~ "oddaljenega namizja, vendar oddaljeno namizje ni na voljo v sejah X11. "
+#~ "Preklopite na sejo Wayland in poskusite znova."
 
 #~ msgid "Open File"
 #~ msgstr "Odpri datoteko"

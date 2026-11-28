@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-09-12 19:36+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -595,56 +595,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "左クリックとドラッグ"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "リモートデスクトップ利用不可"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"アプリケーション <application>%1</application> がリモートデスクトップセッショ"
-"ンを開始しようとしましたが、このシステムはリモートデスクトップに対応していま"
-"せん。Wayland セッションと互換性のあるウィンドウマネージャ (KWin など) を実行"
-"しているか確認してください。"
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"アプリケーション <application>%1</application> がリモートデスクトップセッショ"
-"ンを開始しようとしましたが、X11 セッションはリモートデスクトップに対応してい"
-"ません。Wayland セッションに切り替えてもう一度実行してください。"
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "仮想出力"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "仮想出力 (%1 に共有中)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "リモート操作開始"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -761,13 +729,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "拒否"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "画面共有は利用できません"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -781,7 +749,7 @@ msgstr ""
 "と互換性のあるウィンドウマネージャ (KWin など) を実行しているか確認してくださ"
 "い。"
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1161,6 +1129,32 @@ msgstr "拒否"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "画面録画を開始できませんでした"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "リモートデスクトップ利用不可"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "アプリケーション <application>%1</application> がリモートデスクトップセッ"
+#~ "ションを開始しようとしましたが、このシステムはリモートデスクトップに対応し"
+#~ "ていません。Wayland セッションと互換性のあるウィンドウマネージャ (KWin な"
+#~ "ど) を実行しているか確認してください。"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "アプリケーション <application>%1</application> がリモートデスクトップセッ"
+#~ "ションを開始しようとしましたが、X11 セッションはリモートデスクトップに対応"
+#~ "していません。Wayland セッションに切り替えてもう一度実行してください。"
 
 #~ msgid "Open File"
 #~ msgstr "ファイルを開く"

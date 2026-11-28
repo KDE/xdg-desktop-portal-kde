@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-07-11 16:54+0200\n"
 "Last-Translator: davro <david.brwinow@gmail.com>\n"
 "Language-Team: pl\n"
@@ -598,55 +598,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "Naciśnij lewym przyciskiem myszy i przeciągnij"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "Pulpit zdalny jest niedostępny"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"Program <application>%1</application> próbował rozpocząć sesję zdalnego "
-"pulpitu, ale zdalny pulpit jest niedostępny na tym urządzeniu. Upewnij się, "
-"że korzystasz z sesji Wayland z zgodnym menedżerem okien, na przykład KWin."
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"Program <application>%1</application> próbował rozpocząć sesję zdalnego "
-"pulpitu, ale zdalny pulpit jest niedostępny w sesjach X11. Przełącz się na "
-"sesję Wayland i spróbuj ponownie."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "Wyjście wirtualne"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "Wyjście wirtualne (udostępnione dla %1)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "Rozpoczęto zdalne sterowanie"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -765,13 +734,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "Odmów"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "Udostępnianie ekranu niedostępne"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -785,7 +754,7 @@ msgstr ""
 "się, że korzystasz z sesji Wayland z zgodnym menedżerem okien, na przykład "
 "KWin."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1170,6 +1139,32 @@ msgstr "Odmów"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Nie udało się rozpocząć przesyłania ekranu"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "Pulpit zdalny jest niedostępny"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "Program <application>%1</application> próbował rozpocząć sesję zdalnego "
+#~ "pulpitu, ale zdalny pulpit jest niedostępny na tym urządzeniu. Upewnij "
+#~ "się, że korzystasz z sesji Wayland z zgodnym menedżerem okien, na "
+#~ "przykład KWin."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "Program <application>%1</application> próbował rozpocząć sesję zdalnego "
+#~ "pulpitu, ale zdalny pulpit jest niedostępny w sesjach X11. Przełącz się "
+#~ "na sesję Wayland i spróbuj ponownie."
 
 #~ msgid "Open File"
 #~ msgstr "Otwórz plik"

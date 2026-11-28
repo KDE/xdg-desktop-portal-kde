@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-02-01 18:39+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -622,59 +622,18 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "இடது கிளிக் செய்து இழுக்கவும்"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "பணிமேடை தொலையியக்கம் இயங்கவில்லை"
-
-#: src/remotedesktop.cpp:134
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The application <application>%1</application> tried to start a remote "
-#| "desktop session but remote desktop is not available on this system. "
-#| "Please ensure you are running a Wayland session with a compatible window "
-#| "manager such as KWin."
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"<application>%1</application> ஓர் தொலையியக்கு பணிமேடை அமர்வைத் துவக்க முயற்சித்தது, "
-"ஆனால் இந்த அமர்வில் அந்த அம்சம் இயங்காது. Wayland அமர்வில் இருப்பதையும் பணிமேடை "
-"தொலையியக்கத்தை ஆதரிக்கும் சாளரநிரலை (எ.கா. கேவின்) பயன்படுத்துவதையும் உறுதி செய்யவும்."
-
-#: src/remotedesktop.cpp:138
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "The application <application>%1</application> tried to start a remote "
-#| "desktop session but remote desktop is not available in X11 sessions. "
-#| "Please switch to a Wayland session and try again."
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"<application>%1</application> ஓர் தொலையியக்கு பணிமேடை அமர்வைத் துவக்க முயற்சித்தது, "
-"ஆனால் X11 அமர்வுகளில் அந்த அம்சம் இயங்காது. Wayland அமர்வுக்கு மாறி மீண்டும் முயற்சிக்கவும்."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "மெய்நிகர் வெளியீடு"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "மெய்நிகர் வெளியீடு (%1 உடன் பகிரப்பட்டுள்ளது)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "SNI title that indicates there's a process remotely controlling the system"
@@ -683,7 +642,7 @@ msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "தொலையியக்கி பயனிலுள்ளது"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -805,13 +764,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "நிராகரி"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "திரைப் பகிர்வு இயங்கவில்லை"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -824,7 +783,7 @@ msgstr ""
 "அந்த அம்சம் இயங்காது. Wayland அமர்வில் இருப்பதையும் பணிமேடை தொலையியக்கத்தை ஆதரிக்கும் "
 "சாளரநிரலை (எ.கா. கேவின்) பயன்படுத்துவதையும் உறுதி செய்யவும்."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1256,6 +1215,45 @@ msgstr "நிராகரி"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "திரைப்பகிர்வை தொடங்குதல் தோல்வியடைந்தது"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "பணிமேடை தொலையியக்கம் இயங்கவில்லை"
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid ""
+#~| "The application <application>%1</application> tried to start a remote "
+#~| "desktop session but remote desktop is not available on this system. "
+#~| "Please ensure you are running a Wayland session with a compatible window "
+#~| "manager such as KWin."
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "<application>%1</application> ஓர் தொலையியக்கு பணிமேடை அமர்வைத் துவக்க "
+#~ "முயற்சித்தது, ஆனால் இந்த அமர்வில் அந்த அம்சம் இயங்காது. Wayland அமர்வில் இருப்பதையும் "
+#~ "பணிமேடை தொலையியக்கத்தை ஆதரிக்கும் சாளரநிரலை (எ.கா. கேவின்) பயன்படுத்துவதையும் "
+#~ "உறுதி செய்யவும்."
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid ""
+#~| "The application <application>%1</application> tried to start a remote "
+#~| "desktop session but remote desktop is not available in X11 sessions. "
+#~| "Please switch to a Wayland session and try again."
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "<application>%1</application> ஓர் தொலையியக்கு பணிமேடை அமர்வைத் துவக்க "
+#~ "முயற்சித்தது, ஆனால் X11 அமர்வுகளில் அந்த அம்சம் இயங்காது. Wayland அமர்வுக்கு மாறி "
+#~ "மீண்டும் முயற்சிக்கவும்."
 
 #~ msgid "Open File"
 #~ msgstr "கோப்பை திறத்தல்"

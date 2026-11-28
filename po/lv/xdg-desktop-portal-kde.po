@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-11-20 15:14+0200\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -590,56 +590,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "Kreisais klikšķis un vilkšana"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "Attālā darbvirsma nav pieejama"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"Lietojumprogramma „<application>%1</application>“ mēģināja palaista attālu "
-"darbvirsmas sesiju, tomēr attālā darbvirsma šajā sistēmā nav pieejama. "
-"Pārliecinieties, ka darbināt „Wayland“ sesiju ar saderīgu logu pārvaldnieku, "
-"piemēram, „KWin“."
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"Lietojumprogramma „<application>%1</application>“ mēģināja palaist attālu "
-"darbvirsmas sesiju, tomēr X11 neatbalsta attālas darbvirsmas. Pārslēdzieties "
-"uz „Wayland“ sesiju un mēģiniet vēlreiz."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "Virtuālā izvade"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "Virtuālā izvade (dalīta ar „%1“)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "Sākta attālā vadība"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -756,13 +724,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "Neļaut"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "Ekrāna kopīgošana nav pieejama"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -776,7 +744,7 @@ msgstr ""
 "Pārliecinieties, ka darbināt „Wayland“ sesiju ar saderīgu logu pārvaldnieku, "
 "piemēram, „KWin“."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1156,6 +1124,32 @@ msgstr "Neļaut"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Neizdevās sākt ekrāna ierakstīšanu"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "Attālā darbvirsma nav pieejama"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "Lietojumprogramma „<application>%1</application>“ mēģināja palaista "
+#~ "attālu darbvirsmas sesiju, tomēr attālā darbvirsma šajā sistēmā nav "
+#~ "pieejama. Pārliecinieties, ka darbināt „Wayland“ sesiju ar saderīgu logu "
+#~ "pārvaldnieku, piemēram, „KWin“."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "Lietojumprogramma „<application>%1</application>“ mēģināja palaist attālu "
+#~ "darbvirsmas sesiju, tomēr X11 neatbalsta attālas darbvirsmas. "
+#~ "Pārslēdzieties uz „Wayland“ sesiju un mēģiniet vēlreiz."
 
 #~ msgid "Open File"
 #~ msgstr "Atvērt datni"

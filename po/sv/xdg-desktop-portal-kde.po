@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-08-31 18:27+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -589,56 +589,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "Vänsterklicka och dra"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "Fjärrskrivbord inte tillgängligt"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"Programmet <application>%1</application> försökte starta en "
-"fjärrskrivbordssession. men fjärrskrivbord är inte tillgängligt på det här "
-"systemet. Se till att du kör en Wayland-session med en kompatibel "
-"fönsterhanterare som Kwin."
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"Programmet <application>%1</application> försökte starta en "
-"fjärrskrivbordssession, men fjärrskrivbordet är inte tillgängligt i X11-"
-"sessioner. Byt till en Wayland-session och försök igen."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "Virtuell utmatning"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "Virtuell utmatning (delad med %1)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "Fjärrkontroll startad"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -754,13 +722,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "Neka"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "Skärmdelning inte tillgänglig"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -774,7 +742,7 @@ msgstr ""
 "systemet. Se till att du kör en Wayland-session med en kompatibel "
 "fönsterhanterare som Kwin."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1148,6 +1116,32 @@ msgstr "Neka"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Misslyckades starta skärmutsändning"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "Fjärrskrivbord inte tillgängligt"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "Programmet <application>%1</application> försökte starta en "
+#~ "fjärrskrivbordssession. men fjärrskrivbord är inte tillgängligt på det "
+#~ "här systemet. Se till att du kör en Wayland-session med en kompatibel "
+#~ "fönsterhanterare som Kwin."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "Programmet <application>%1</application> försökte starta en "
+#~ "fjärrskrivbordssession, men fjärrskrivbordet är inte tillgängligt i X11-"
+#~ "sessioner. Byt till en Wayland-session och försök igen."
 
 #~ msgid "Open File"
 #~ msgstr "Öppna fil"

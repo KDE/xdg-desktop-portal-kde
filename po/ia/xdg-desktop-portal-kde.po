@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 01:10+0000\n"
+"POT-Creation-Date: 2026-11-28 01:12+0000\n"
 "PO-Revision-Date: 2026-09-02 16:09+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -597,56 +597,24 @@ msgctxt "Mouse action"
 msgid "Left-click and drag"
 msgstr "Clicca a sinistra e trahe"
 
-#: src/remotedesktop.cpp:132
-#, kde-format
-msgctxt "@title:window"
-msgid "Remote Desktop Not Available"
-msgstr "Scriptorio remote non disponibile"
-
-#: src/remotedesktop.cpp:134
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available on this system. Please "
-"ensure you are running a Wayland session with a compatible window manager "
-"such as KWin."
-msgstr ""
-"Le application <application>%1</application> tentava initiar un session de  "
-"scriptorio remote, sed le scriptorio remote non es disponibile in iste "
-"systema.  Per favor, assecura te que tu executa un session de Wayland con un "
-"gerente  de fenestras compatibile tal como KWin."
-
-#: src/remotedesktop.cpp:138
-#, kde-kuit-format
-msgctxt "@info"
-msgid ""
-"The application <application>%1</application> tried to start a remote "
-"desktop session, but remote desktop is not available in X11 sessions. Please "
-"switch to a Wayland session and try again."
-msgstr ""
-"Le application <application>%1</application> tentava initiar un session de "
-"scriptorio remote, sed le scriptorio remote non es disponibile in sessiones "
-"de X11. Per favor, cambia a un session Wayland e tenta de novo."
-
-#: src/remotedesktop.cpp:202 src/screencast.cpp:235
+#: src/remotedesktop.cpp:185 src/screencast.cpp:235
 #, kde-format
 msgid "Virtual Output"
 msgstr "Sortita Virtual"
 
-#: src/remotedesktop.cpp:203 src/screencast.cpp:236
+#: src/remotedesktop.cpp:186 src/screencast.cpp:236
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
 msgstr "Sortita Virtual (compartite con %1)"
 
-#: src/remotedesktop.cpp:314
+#: src/remotedesktop.cpp:297
 #, kde-format
 msgctxt "@title:window title of notification about input systems taken over"
 msgid "Remote Control Started"
 msgstr "Controlo remote o teleguidage initiava"
 
-#: src/remotedesktop.cpp:636
+#: src/remotedesktop.cpp:619
 #, kde-format
 msgctxt ""
 "SNI title that indicates there's a process remotely controlling the system"
@@ -766,13 +734,13 @@ msgctxt "@action:button Deny the application gaining extra privileges"
 msgid "Deny"
 msgstr "Nega"
 
-#: src/screencast.cpp:154
+#: src/screencast.cpp:185
 #, kde-format
 msgctxt "@title:window"
 msgid "Screen Sharing Not Available"
 msgstr "Compartir de schermo non disponibile"
 
-#: src/screencast.cpp:156
+#: src/screencast.cpp:187
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -786,7 +754,7 @@ msgstr ""
 "systema.  Per favor, assecura te que tu executa un session de Wayland con un "
 "gerente  de fenestras compatibile tal como KWin."
 
-#: src/screencast.cpp:160
+#: src/screencast.cpp:191
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -1172,6 +1140,32 @@ msgstr "Nega"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Il falleva a initiar screencasting"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remote Desktop Not Available"
+#~ msgstr "Scriptorio remote non disponibile"
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available on this system. "
+#~ "Please ensure you are running a Wayland session with a compatible window "
+#~ "manager such as KWin."
+#~ msgstr ""
+#~ "Le application <application>%1</application> tentava initiar un session "
+#~ "de  scriptorio remote, sed le scriptorio remote non es disponibile in "
+#~ "iste systema.  Per favor, assecura te que tu executa un session de "
+#~ "Wayland con un gerente  de fenestras compatibile tal como KWin."
+
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "The application <application>%1</application> tried to start a remote "
+#~ "desktop session, but remote desktop is not available in X11 sessions. "
+#~ "Please switch to a Wayland session and try again."
+#~ msgstr ""
+#~ "Le application <application>%1</application> tentava initiar un session "
+#~ "de scriptorio remote, sed le scriptorio remote non es disponibile in "
+#~ "sessiones de X11. Per favor, cambia a un session Wayland e tenta de novo."
 
 #~ msgid "Open File"
 #~ msgstr "Aperi file"
