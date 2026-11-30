@@ -6,8 +6,8 @@
 #pragma once
 
 #include <QGuiApplication>
-#include <QPair>
 #include <QPoint>
+#include <utility>
 
 #include <variant>
 
@@ -17,4 +17,4 @@ enum class BarrierFailureReason {
     BetweenScreensOrDoesNotFill,
 };
 
-std::variant<BarrierFailureReason, QPair<QPoint, QPoint>> checkAndMakeBarrier(int x1, int y1, int x2, int y2, const QList<QRect> &screenGeometries);
+std::variant<BarrierFailureReason, std::pair<QPoint, QPoint>> checkAndMakeBarrier(int x1, int y1, int x2, int y2, const QList<QRect> &screenGeometries);

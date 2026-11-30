@@ -42,7 +42,7 @@ constexpr inline Response fromDialogCode(QDialog::DialogCode c)
 using VariantMapMap = QMap<QString, QMap<QString, QVariant>>;
 
 /// sa{sv}
-using Shortcut = QPair<QString, QVariantMap>;
+using Shortcut = std::pair<QString, QVariantMap>;
 
 /// a(sa{sv})
 using Shortcuts = QList<Shortcut>;

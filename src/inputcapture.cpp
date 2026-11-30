@@ -558,7 +558,7 @@ InputCaptureSession::InputCaptureSession(QObject *parent, const QString &appId, 
 
 InputCaptureSession::~InputCaptureSession() = default;
 
-void InputCaptureSession::addBarrier(uint id, const QPair<QPoint, QPoint> &barrier)
+void InputCaptureSession::addBarrier(uint id, const std::pair<QPoint, QPoint> &barrier)
 {
     m_barriers.push_back({id, barrier.first, barrier.second});
 }

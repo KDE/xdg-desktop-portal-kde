@@ -7,7 +7,7 @@
 
 #include <QScreen>
 
-std::variant<BarrierFailureReason, QPair<QPoint, QPoint>> checkAndMakeBarrier(int x1, int y1, int x2, int y2, const QList<QRect> &screenGeometries)
+std::variant<BarrierFailureReason, std::pair<QPoint, QPoint>> checkAndMakeBarrier(int x1, int y1, int x2, int y2, const QList<QRect> &screenGeometries)
 {
     // This function checks and  allows barriers that are
     // - fully on a  edge of a screen
@@ -64,5 +64,5 @@ std::variant<BarrierFailureReason, QPair<QPoint, QPoint>> checkAndMakeBarrier(in
         std::swap(x1, y1);
         std::swap(x2, y2);
     }
-    return QPair<QPoint, QPoint>{{x1, y1}, {x2, y2}};
+    return std::pair<QPoint, QPoint>{{x1, y1}, {x2, y2}};
 }

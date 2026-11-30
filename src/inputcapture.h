@@ -137,7 +137,7 @@ public:
 
     QDBusPendingReply<QDBusUnixFileDescriptor> connectToEIS();
 
-    void addBarrier(uint id, const QPair<QPoint, QPoint> &barriers);
+    void addBarrier(uint id, const std::pair<QPoint, QPoint> &barriers);
     void clearBarriers();
 
     [[nodiscard]] bool clipboardEnabled() const;

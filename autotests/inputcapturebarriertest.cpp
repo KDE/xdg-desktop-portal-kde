@@ -7,7 +7,7 @@
 
 #include "../src/inputcapturebarrier.h"
 
-using Barrier = QPair<QPoint, QPoint>;
+using Barrier = std::pair<QPoint, QPoint>;
 
 template<typename T, typename... Ts>
 bool operator==(const T &t, const std::variant<Ts...> &variant)
