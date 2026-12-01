@@ -74,6 +74,7 @@ PortalDialog {
                     KQC.KeySequenceItem {
                         id: keySequenceItem
                         Layout.alignment: Qt.AlignRight
+                        patterns: KQC.ShortcutPattern.Modifier |  KQC.ShortcutPattern.ModifierAndKey
                         showCancelButton: true
                         keySequence: delegate.model.keySequence
                         onKeySequenceModified: {
