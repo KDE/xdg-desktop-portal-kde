@@ -13,6 +13,7 @@
 #include <QDBusAbstractAdaptor>
 #include <QDBusObjectPath>
 
+#include "logoutinhibition.h"
 #include "request.h"
 
 class SessionStateMonitorSession;
@@ -59,7 +60,7 @@ private:
     void updateState(SessionStateMonitorSession *session, LockScreenState, SessionState state);
     void queryCanShutDownComplete();
     QHash<QDBusObjectPath, SessionStateMonitorSession *> m_monitors;
-    QHash<QDBusObjectPath, QString /*appId*/> m_appsBlockingLogout;
+    QHash<QDBusObjectPath, LogoutInhibition> m_appsBlockingLogout;
     QDBusMessage m_pendingCanShutDownReply;
     LockScreenState m_lockState = LockScreenInactive;
     SessionState m_sessionState = Running;

@@ -14,6 +14,7 @@
 #include <QDBusConnection>
 #include <QDBusContext>
 #include <QDBusMessage>
+#include <QDBusMetaType>
 #include <QDBusPendingCall>
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
@@ -52,10 +53,10 @@ public:
     explicit SessionStateAdaptor(InhibitPortal *parent = nullptr);
 
 public Q_SLOTS:
-    bool queryCanEndSession()
+    QList<LogoutInhibition> queryCanEndSession()
     {
         m_inhibitPortal->queryCanEndSession(message());
-        return true; // reply value will be ignored, handled async above
+        return {}; // reply value will be ignored, handled async above
     }
     void endSession()
     {
@@ -70,6 +71,8 @@ SessionStateAdaptor::SessionStateAdaptor(InhibitPortal *parent)
     : QObject(parent)
     , m_inhibitPortal(parent)
 {
+    qDBusRegisterMetaType<LogoutInhibition>();
+    qDBusRegisterMetaType<QList<LogoutInhibition>>();
     QDBusConnection::sessionBus().registerObject(QStringLiteral("/org/kde/SessionState"), this, QDBusConnection::ExportAllSlots);
 }
 
@@ -182,7 +185,11 @@ void InhibitPortal::Inhibit(const QDBusObjectPath &handle, const QString &app_id
     [[maybe_unused]] auto request = new InhibitionRequest(handle, policies, app_id, options.value(QStringLiteral("reason")).toString(), this);
 
     if (flags & 1) { // Block logout
-        m_appsBlockingLogout[handle] = app_id;
+        m_appsBlockingLogout[handle] = {
+            .appId = app_id,
+            .window = window,
+            .reason = options.value(QStringLiteral("reason")).toString(),
+        };
         connect(request, &Request::closeRequested, this, [this, handle]() {
             m_appsBlockingLogout.remove(handle);
         });
@@ -277,9 +284,14 @@ void InhibitPortal::queryCanShutDownComplete()
     }
 
     QDBusMessage message = m_pendingCanShutDownReply.createReply();
-    message << m_appsBlockingLogout.isEmpty();
+    QList<LogoutInhibition> inhibitors;
+    inhibitors.reserve(m_appsBlockingLogout.size());
+    for (const auto &inhibition : std::as_const(m_appsBlockingLogout)) {
+        inhibitors.append(inhibition);
+    }
+    message << QVariant::fromValue(inhibitors);
 
-    qCWarning(XdgDesktopPortalKdeInhibit) << "querying shutdown completed, returning" << m_appsBlockingLogout.isEmpty();
+    qCDebug(XdgDesktopPortalKdeInhibit) << "querying shutdown completed, returning" << inhibitors.size() << "logout inhibitors";
 
     QDBusConnection::sessionBus().send(message);
     m_pendingCanShutDownReply = QDBusMessage();
