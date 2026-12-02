@@ -9,7 +9,7 @@
 <suppress>
 <id>functionStatic</id>
 </suppress>
-<surpress>
+<suppress>
 <id>shadowFunction</id>
-</surpress>
+</suppress>
 </suppressions>
