@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"POT-Creation-Date: 2026-12-03 03:08+0000\n"
 "PO-Revision-Date: 2024-11-23 12:11+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -328,13 +328,13 @@ msgid_plural "%2 wants to register the following %1 shortcuts:"
 msgstr[0] "An application requested access to:\n"
 msgstr[1] "An application requested access to:\n"
 
-#: src/GlobalShortcutsDialog.qml:91
+#: src/GlobalShortcutsDialog.qml:92
 #, kde-format
 msgctxt "@action:button"
 msgid "See Other Shortcuts…"
 msgstr ""
 
-#: src/GlobalShortcutsDialog.qml:92
+#: src/GlobalShortcutsDialog.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View other shortcuts registered by this application"

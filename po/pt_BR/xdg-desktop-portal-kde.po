@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"POT-Creation-Date: 2026-12-03 03:08+0000\n"
 "PO-Revision-Date: 2026-11-19 05:00-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -314,13 +314,13 @@ msgid_plural "%2 wants to register the following %1 shortcuts:"
 msgstr[0] "%2 deseja registrar o seguinte atalho:"
 msgstr[1] "%2 deseja registrar os seguintes %1 atalhos:"
 
-#: src/GlobalShortcutsDialog.qml:91
+#: src/GlobalShortcutsDialog.qml:92
 #, kde-format
 msgctxt "@action:button"
 msgid "See Other Shortcuts…"
 msgstr "Ver outros atalhos…"
 
-#: src/GlobalShortcutsDialog.qml:92
+#: src/GlobalShortcutsDialog.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View other shortcuts registered by this application"

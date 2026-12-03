@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-19 03:23+0000\n"
+"POT-Creation-Date: 2026-12-03 03:08+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -309,13 +309,13 @@ msgstr[0] "%2 chce zaregistrovať nasledujúcu skratku:"
 msgstr[1] "%2 chce zaregistrovať nasledujúce %1 skratky:"
 msgstr[2] "%2 chce zaregistrovať nasledujúcich %1 skratiek:"
 
-#: src/GlobalShortcutsDialog.qml:91
+#: src/GlobalShortcutsDialog.qml:92
 #, kde-format
 msgctxt "@action:button"
 msgid "See Other Shortcuts…"
 msgstr "See Other Shortcuts…"
 
-#: src/GlobalShortcutsDialog.qml:92
+#: src/GlobalShortcutsDialog.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View other shortcuts registered by this application"
