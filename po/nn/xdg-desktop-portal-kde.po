@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-11-12 22:04+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -318,13 +318,13 @@ msgid_plural "%2 wants to register the following %1 shortcuts:"
 msgstr[0] "%2 ønskjer å registrera følgjande snøggtast:"
 msgstr[1] "%2 ønskjer å registrera dei følgjande %1 snøggtastane:"
 
-#: src/GlobalShortcutsDialog.qml:91
+#: src/GlobalShortcutsDialog.qml:92
 #, kde-format
 msgctxt "@action:button"
 msgid "See Other Shortcuts…"
 msgstr "Sjå andre snøggtastar …"
 
-#: src/GlobalShortcutsDialog.qml:92
+#: src/GlobalShortcutsDialog.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View other shortcuts registered by this application"
@@ -1132,9 +1132,3 @@ msgstr ""
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Klarte ikkje starta skjermdeling"
-
-#, fuzzy
-#~| msgid "Remote desktop"
-#~ msgctxt "@title:window"
-#~ msgid "Remote Desktop Not Available"
-#~ msgstr "Eksternt skrivebord"

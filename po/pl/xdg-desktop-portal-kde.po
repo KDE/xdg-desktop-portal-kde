@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 01:12+0000\n"
+"POT-Creation-Date: 2026-12-03 01:04+0000\n"
 "PO-Revision-Date: 2026-07-11 16:54+0200\n"
 "Last-Translator: davro <david.brwinow@gmail.com>\n"
 "Language-Team: pl\n"
@@ -329,13 +329,13 @@ msgstr[0] "%2 chce zarejestrować następujący skrót:"
 msgstr[1] "%2 chce zarejestrować następujące %1 skróty:"
 msgstr[2] "%2 chce zarejestrować następujące %1 skrótów:"
 
-#: src/GlobalShortcutsDialog.qml:91
+#: src/GlobalShortcutsDialog.qml:92
 #, kde-format
 msgctxt "@action:button"
 msgid "See Other Shortcuts…"
 msgstr "Zobacz inne skróty…"
 
-#: src/GlobalShortcutsDialog.qml:92
+#: src/GlobalShortcutsDialog.qml:93
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View other shortcuts registered by this application"
