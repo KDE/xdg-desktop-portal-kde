@@ -67,7 +67,15 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED
 
 find_package(KWayland ${PROJECT_DEP_VERSION} REQUIRED)
 
-ecm_find_qmlmodule(org.kde.iconthemes 1.0)
+ecm_find_qmlmodule(org.kde.iconthemes REQUIRED)
+ecm_find_qmlmodule(org.kde.ki18n REQUIRED)
+ecm_find_qmlmodule(org.kde.kcmutils REQUIRED)
+ecm_find_qmlmodule(org.kde.pipewire REQUIRED)
+ecm_find_qmlmodule(org.kde.kirigamiaddons.components REQUIRED)
+ecm_find_qmlmodule(org.kde.kquickcontrols REQUIRED)
+ecm_find_qmlmodule(org.kde.kitemmodels REQUIRED)
+ecm_find_qmlmodule(org.kde.taskmanager REQUIRED)
+
 find_package(Wayland 1.15 REQUIRED COMPONENTS Client)
 find_package(PlasmaWaylandProtocols 1.7.0 REQUIRED)
 
