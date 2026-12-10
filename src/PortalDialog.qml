@@ -2,6 +2,7 @@
  *  SPDX-FileCopyrightText: 2021 Aleix Pol Gonzalez <aleixpol@kde.org>
  *  SPDX-FileCopyrightText: 2021-2024 Devin Lin <devin@kde.org>
  *  SPDX-FileCopyrightText: 2025 Harald Sitter <sitter@kde.org>
+  * SPDX-FileCopyrightText: 2026 Oleksii Danyliuk <oleksii.danyliuk@gofore.com>
  *
  *  SPDX-License-Identifier: LGPL-2.0-or-later
  */
@@ -185,6 +186,8 @@ Kirigami.AbstractApplicationWindow {
             anchors.fill: Kirigami.Settings.isMobile ? undefined : parent
             anchors.centerIn: Kirigami.Settings.isMobile ? parent : undefined
             anchors.margins: Kirigami.Settings.isMobile ? glow.cornerRadius : 0
+            width: Kirigami.Settings.isMobile ? Math.min(implicitWidth, contentLayout.width - 2 * glow.cornerRadius) : undefined
+            height: Kirigami.Settings.isMobile ? Math.min(implicitHeight, contentLayout.height - 2 * glow.cornerRadius) : undefined
             topPadding: 0
             bottomPadding: 0
             rightPadding: 0
