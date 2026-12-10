@@ -61,7 +61,7 @@ PortalDialog {
                         title: delegate.model.display
                         font: delegate.font
                     }
-                        Kirigami.Icon {
+                    Kirigami.Icon {
                         id: conflictIcon
                         visible: delegate.model.globalConflict || delegate.model.standardConflict || delegate.model.internalConflict
                         source: "data-warning"
