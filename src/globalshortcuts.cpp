@@ -386,6 +386,22 @@ GlobalShortcutsSession::~GlobalShortcutsSession() = default;
 
 void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
 {
+    QSet<QString> requestedIds;
+    for (const auto &shortcut : shortcuts) {
+        if (!shortcut.id.isEmpty()) {
+            requestedIds.insert(shortcut.id);
+        }
+    }
+
+    // We can forget the shortcuts that aren't around anymore
+    std::erase_if(m_shortcuts, [&](const auto &idActionPair) {
+        if (!requestedIds.contains(idActionPair.first)) {
+            KGlobalAccel::self()->removeAllShortcuts(idActionPair.second.get());
+            return true;
+        }
+        return false;
+    });
+
     const QList<KGlobalShortcutInfo> shortcutInfos = m_component->allShortcutInfos();
     QHash<QString, KGlobalShortcutInfo> shortcutInfosByName;
     shortcutInfosByName.reserve(shortcutInfos.size());
@@ -423,22 +439,7 @@ void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
         }
         // If it's a new shortcut assign keySequence otherwise the old ones will be loaded.
         KGlobalAccel::self()->setShortcut(action.get(), {shortcut.keySequence}, KGlobalAccel::Autoloading);
-
-        shortcutInfosByName.remove(shortcut.id);
     }
-
-    // We can forget the shortcuts that aren't around anymore
-    while (!shortcutInfosByName.isEmpty()) {
-        const QString shortcutName = shortcutInfosByName.begin().key();
-        auto it = m_shortcuts.find(shortcutName);
-        if (it != m_shortcuts.end()) {
-            KGlobalAccel::self()->removeAllShortcuts(it->second.get());
-            m_shortcuts.erase(it);
-        }
-        shortcutInfosByName.erase(shortcutInfosByName.begin());
-    }
-
-    Q_ASSERT(static_cast<qsizetype>(m_shortcuts.size()) == shortcuts.size());
 }
 
 void GlobalShortcutsSession::loadActions()
