@@ -56,7 +56,7 @@ msgstr "Izvēlēties programmu, lai atvērtu <filename>%1</filename>"
 msgctxt ""
 "Find some more apps that can open this content using the Discover app store"
 msgid "Find More in Discover…"
-msgstr "Atrodiet vairāk ar „Discover“…"
+msgstr "Meklēt vairāk ar „Discover“…"
 
 #: src/AppChooserDialog.qml:40
 #, kde-format
@@ -68,7 +68,7 @@ msgstr "Atvērt"
 #, kde-format
 msgctxt "@option:check %1 is description of a file type, like 'PNG image'"
 msgid "Set as default app to open %1 files"
-msgstr "Norādiet noklusējuma programmu „%1“ datnēm"
+msgstr "Iestatīt kā noklusējuma programmu „%1“ datņu atvēršanai"
 
 #: src/AppChooserDialog.qml:122
 #, kde-format
@@ -174,8 +174,9 @@ msgid ""
 "This will force %1 to quit when its last window is closed. This could cause "
 "data loss if the application has any unsaved changes when it happens."
 msgstr ""
-"Šī darbība liks „%1“ aizvērt pēc pēdējā loga aizvēršanas. Tas var izraisīt "
-"datu zaudēšanu, ja aizvēršanās brīdī programmā ir kādas nesaglabāts izmaiņas."
+"Šī darbība liks „%1“ aizvērties pēc pēdējā loga aizvēršanas. Tas var "
+"izraisīt datu zaudēšanu, ja aizvēršanās brīdī programmā ir kādas "
+"nesaglabātas izmaiņas."
 
 #: src/background.cpp:161
 #, kde-format
@@ -214,7 +215,7 @@ msgid ""
 "A launcher to open the following application will appear in application "
 "launchers:"
 msgstr ""
-"Starp lietojumprogrammu palaidējiem būs redzams palaidējs šī programmas "
+"Starp lietojumprogrammu palaidējiem būs redzams palaidējs šīs programmas "
 "atvēršanai:"
 
 #: src/DynamicLauncherDialog.qml:73
@@ -227,7 +228,7 @@ msgstr "Nosaukums"
 #, kde-format
 msgctxt "@title Something asked to create a launcher for an app or a website"
 msgid "Launcher Requested"
-msgstr "Pieprasa palaidēju"
+msgstr "Pieprasīts palaidējs"
 
 #: src/DynamicLauncherDialog.qml:100
 #, kde-format
@@ -385,7 +386,7 @@ msgstr "„%1“ programmai būs ļauts nākotnē pārņemt peles rādītāju un
 #, kde-format
 msgctxt "@title:window"
 msgid "Input Capture Requested"
-msgstr "Nepieciešama ievades tveršana"
+msgstr "Pieprasīta ievades tveršana"
 
 #: src/InputCaptureDialog.qml:20
 #, kde-format
@@ -464,7 +465,7 @@ msgstr "Izveidot mapi"
 #: src/kirigami-filepicker/declarative/FilePicker.qml:127
 #, kde-format
 msgid "Filter Filetype"
-msgstr "Filtrēta datnes tipu"
+msgstr "Filtrēt datnes tipu"
 
 #: src/kirigami-filepicker/declarative/FilePicker.qml:131
 #, kde-format
@@ -599,7 +600,7 @@ msgstr "Virtuālā izvade"
 #, kde-format
 msgctxt "%1 is the application name"
 msgid "Virtual Output (shared with %1)"
-msgstr "Virtuālā izvade (dalīta ar „%1“)"
+msgstr "Virtuālā izvade (kopīgota ar „%1“)"
 
 #: src/remotedesktop.cpp:297
 #, kde-format
@@ -625,7 +626,7 @@ msgstr "Pieprasīta attālā vadība"
 msgctxt "@info"
 msgid "Allow an unidentifiable application to gain remote control privileges?"
 msgstr ""
-"Vai atļaut neidentificējamai programmai iegūt attālas vadības tiesības?"
+"Vai atļaut neidentificējamai programmai iegūt attālās vadības tiesības?"
 
 #: src/remotedesktopdialog.cpp:43
 #, kde-format
@@ -638,7 +639,7 @@ msgstr "Vai atļaut „%1“ iegūt attālās vadības tiesības?"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Only allow if you know which application made the request."
-msgstr "Atļaut tikai tad, ja zināt, kura programma izteica lūgumu."
+msgstr "Atļaujiet tikai tad, ja zināt, kura programma izteica lūgumu."
 
 #: src/remotedesktopdialog.cpp:56
 #, kde-format
@@ -674,7 +675,7 @@ msgid ""
 " - Move the pointer and type keystrokes"
 msgstr ""
 "\n"
-" — Pārvietot peles rādītāju un rakstīt"
+" — pārvietot peles rādītāju un rakstīt"
 
 #: src/remotedesktopdialog.cpp:72
 #, kde-format
@@ -710,7 +711,7 @@ msgid ""
 " - Move the pointer and type keystrokes"
 msgstr ""
 "\n"
-" — Pārvietot peles rādītāju un rakstīt"
+" — pārvietot peles rādītāju un rakstīt"
 
 #: src/RemoteDesktopDialog.qml:36
 #, kde-format
@@ -772,7 +773,7 @@ msgstr "Beigt"
 #, kde-format
 msgctxt "@info:tooltip %1 the app that receives the screencast"
 msgid "Sharing contents to %1"
-msgstr "Dalās ar saturu uz „%1“"
+msgstr "Kopīgo saturu ar „%1“"
 
 #: src/screencast.cpp:488
 #, kde-format
@@ -804,7 +805,7 @@ msgstr "Izvēlieties ar „%1“ kopīgojamos ekrānus:"
 #: src/screenchooserdialog.cpp:214
 #, kde-format
 msgid "Choose a screen to share with an unidentifiable application:"
-msgstr "Izvēlēties ekrānu, kurus kopīgot ar neidentificēto programmu:"
+msgstr "Izvēlieties ekrānu, kuru koplietot ar neidentificējamu programmu:"
 
 #: src/screenchooserdialog.cpp:216
 #, kde-format
@@ -867,8 +868,7 @@ msgstr "Izvēlieties, ko kopīgot ar „%1“:"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Only share anything if you know which application made the request."
-msgstr ""
-"Ļaujot kopīgošanu tikai tad, ja zināt, kura programma to ir pieprasījusi."
+msgstr "Koplietojiet tikai tad, ja zināt, kura programma to ir pieprasījusi."
 
 #: src/ScreenChooserDialog.qml:121
 #, kde-format
@@ -1025,7 +1025,7 @@ msgstr "Neļaut"
 #, kde-format
 msgctxt "@title"
 msgid "Share user info with %1?"
-msgstr "Vai kopīgot lietotāja informāciju ar „%1“"
+msgstr "Vai koplietot lietotāja informāciju ar „%1“?"
 
 #: src/userinfodialog.cpp:56
 #, kde-kuit-format
