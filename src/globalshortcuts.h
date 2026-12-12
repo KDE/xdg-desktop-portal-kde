@@ -27,7 +27,6 @@ public:
     QKeySequence preferredKeySequence;
 };
 
-
 class GlobalShortcutsSession : public Session
 {
     Q_OBJECT
@@ -45,10 +44,7 @@ public:
 
     QVariant shortcutDescriptionsVariant() const;
     Shortcuts shortcutDescriptions() const;
-    KGlobalAccelComponentInterface *component() const
-    {
-        return m_component;
-    }
+    KGlobalAccelComponentInterface *getOrInitializeComponent();
     QString componentName() const
     {
         return m_appId.isEmpty() ? QLatin1String("token_") + m_token : m_appId;
@@ -63,7 +59,7 @@ private:
     const QString m_token;
     std::unordered_map<QString, std::unique_ptr<QAction>> m_shortcuts;
     KGlobalAccelInterface *const m_globalAccelInterface;
-    KGlobalAccelComponentInterface *const m_component;
+    KGlobalAccelComponentInterface *m_component = nullptr;
 };
 
 class GlobalShortcutsPortal : public QDBusAbstractAdaptor
