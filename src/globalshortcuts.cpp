@@ -352,10 +352,6 @@ GlobalShortcutsSession::GlobalShortcutsSession(QObject *parent, const QString &a
     , m_token(path.mid(path.lastIndexOf(u'/') + 1))
     , m_globalAccelInterface(
           new KGlobalAccelInterface(QStringLiteral("org.kde.kglobalaccel"), QStringLiteral("/kglobalaccel"), QDBusConnection::sessionBus(), this))
-    , m_component(new KGlobalAccelComponentInterface(m_globalAccelInterface->service(),
-                                                     m_globalAccelInterface->getComponent(componentName()).value().path(),
-                                                     m_globalAccelInterface->connection(),
-                                                     this))
 {
     qDBusRegisterMetaType<KGlobalShortcutInfo>();
     qDBusRegisterMetaType<QList<KGlobalShortcutInfo>>();
@@ -374,15 +370,32 @@ GlobalShortcutsSession::GlobalShortcutsSession(QObject *parent, const QString &a
                     }
                 }
             });
-    connect(m_component, &KGlobalAccelComponentInterface::pressed, this, [this](const QString &actionUnique, const QVariantMap &info) {
-        Q_EMIT shortcutActivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
-    });
-    connect(m_component, &KGlobalAccelComponentInterface::released, this, [this](const QString &actionUnique, const QVariantMap &info) {
-        Q_EMIT shortcutDeactivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
-    });
 }
 
 GlobalShortcutsSession::~GlobalShortcutsSession() = default;
+
+KGlobalAccelComponentInterface *GlobalShortcutsSession::getOrInitializeComponent()
+{
+    if (!m_component) {
+        // NoSuchComponent error is normal before the first action is registered.
+        auto reply = m_globalAccelInterface->getComponent(componentName());
+        if (reply.waitForFinished(); !reply.isValid()) {
+            qCDebug(XdgDesktopPortalKdeGlobalShortcuts) << componentName() << "component not found.";
+            return nullptr;
+        }
+
+        m_component = new KGlobalAccelComponentInterface(m_globalAccelInterface->service(), reply.value().path(), m_globalAccelInterface->connection(), this);
+
+        connect(m_component, &KGlobalAccelComponentInterface::pressed, this, [this](const QString &actionUnique, const QVariantMap &info) {
+            Q_EMIT shortcutActivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
+        });
+        connect(m_component, &KGlobalAccelComponentInterface::released, this, [this](const QString &actionUnique, const QVariantMap &info) {
+            Q_EMIT shortcutDeactivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
+        });
+    }
+
+    return m_component;
+}
 
 void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
 {
@@ -402,11 +415,14 @@ void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
         return false;
     });
 
-    const QList<KGlobalShortcutInfo> shortcutInfos = m_component->allShortcutInfos();
     QHash<QString, KGlobalShortcutInfo> shortcutInfosByName;
-    shortcutInfosByName.reserve(shortcutInfos.size());
-    for (const auto &shortcutInfo : shortcutInfos) {
-        shortcutInfosByName[shortcutInfo.uniqueName()] = shortcutInfo;
+    KGlobalAccelComponentInterface *component = getOrInitializeComponent();
+    if (component) {
+        const QList<KGlobalShortcutInfo> shortcutInfos = component->allShortcutInfos();
+        shortcutInfosByName.reserve(shortcutInfos.size());
+        for (const auto &shortcutInfo : shortcutInfos) {
+            shortcutInfosByName[shortcutInfo.uniqueName()] = shortcutInfo;
+        }
     }
 
     for (const auto &shortcut : shortcuts) {
@@ -440,14 +456,23 @@ void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
         // If it's a new shortcut assign keySequence otherwise the old ones will be loaded.
         KGlobalAccel::self()->setShortcut(action.get(), {shortcut.keySequence}, KGlobalAccel::Autoloading);
     }
+
+    if (!component) {
+        getOrInitializeComponent();
+    }
 }
 
 void GlobalShortcutsSession::loadActions()
 {
     m_shortcuts.clear();
 
-    const QList<KGlobalShortcutInfo> shortcutInfos = m_component->allShortcutInfos();
+    KGlobalAccelComponentInterface *component = getOrInitializeComponent();
+    if (!component) {
+        return;
+    }
+
     QHash<QString, KGlobalShortcutInfo> shortcutInfosByName;
+    const QList<KGlobalShortcutInfo> shortcutInfos = component->allShortcutInfos();
     shortcutInfosByName.reserve(shortcutInfos.size());
     for (const auto &shortcutInfo : shortcutInfos) {
         shortcutInfosByName[shortcutInfo.uniqueName()] = shortcutInfo;
@@ -464,6 +489,8 @@ void GlobalShortcutsSession::loadActions()
         action->setText(info.friendlyName());
         action->setShortcuts(info.keys());
     }
+
+    qCDebug(XdgDesktopPortalKdeGlobalShortcuts) << m_shortcuts.size() << "actions loaded.";
 }
 
 QVariant GlobalShortcutsSession::shortcutDescriptionsVariant() const
