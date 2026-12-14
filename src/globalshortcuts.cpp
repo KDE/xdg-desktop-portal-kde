@@ -212,12 +212,18 @@ uint GlobalShortcutsPortal::CreateSession(const QDBusObjectPath &handle,
         Q_EMIT ShortcutsChanged(session_handle, session->shortcutDescriptions());
     });
 
-    connect(session, &GlobalShortcutsSession::shortcutActivated, this, [this, session](const QString &shortcutName, qlonglong timestamp) {
-        Q_EMIT Activated(QDBusObjectPath(session->handle()), shortcutName, timestamp);
-    });
-    connect(session, &GlobalShortcutsSession::shortcutDeactivated, this, [this, session](const QString &shortcutName, qlonglong timestamp) {
-        Q_EMIT Deactivated(QDBusObjectPath(session->handle()), shortcutName, timestamp);
-    });
+    connect(session,
+            &GlobalShortcutsSession::shortcutActivated,
+            this,
+            [this, session](const QString &shortcutName, qlonglong timestamp, const QVariantMap &options) {
+                Q_EMIT Activated(QDBusObjectPath(session->handle()), shortcutName, timestamp, options);
+            });
+    connect(session,
+            &GlobalShortcutsSession::shortcutDeactivated,
+            this,
+            [this, session](const QString &shortcutName, qlonglong timestamp, const QVariantMap &options) {
+                Q_EMIT Deactivated(QDBusObjectPath(session->handle()), shortcutName, timestamp, options);
+            });
 
     Q_UNUSED(results);
     return PortalResponse::Success;
@@ -387,10 +393,18 @@ KGlobalAccelComponentInterface *GlobalShortcutsSession::getOrInitializeComponent
         m_component = new KGlobalAccelComponentInterface(m_globalAccelInterface->service(), reply.value().path(), m_globalAccelInterface->connection(), this);
 
         connect(m_component, &KGlobalAccelComponentInterface::pressed, this, [this](const QString &actionUnique, const QVariantMap &info) {
-            Q_EMIT shortcutActivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
+            QVariantMap options;
+            if (QVariant token = info.value(u"xdgActivationToken"_s); token.canConvert<QString>()) {
+                options["activation_token"_L1] = token;
+            }
+            Q_EMIT shortcutActivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong(), options);
         });
         connect(m_component, &KGlobalAccelComponentInterface::released, this, [this](const QString &actionUnique, const QVariantMap &info) {
-            Q_EMIT shortcutDeactivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong());
+            QVariantMap options;
+            if (QVariant token = info.value(u"xdgActivationToken"_s); token.canConvert<QString>()) {
+                options["activation_token"_L1] = token;
+            }
+            Q_EMIT shortcutDeactivated(actionUnique, info.value(u"x11Timestamp"_s).toULongLong(), options);
         });
     }
 
