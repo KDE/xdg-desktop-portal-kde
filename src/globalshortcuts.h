@@ -52,8 +52,8 @@ public:
 
 Q_SIGNALS:
     void shortcutsChanged();
-    void shortcutActivated(const QString &shortcutName, qlonglong timestamp);
-    void shortcutDeactivated(const QString &shortcutName, qlonglong timestamp);
+    void shortcutActivated(const QString &shortcutName, qlonglong timestamp, const QVariantMap &options);
+    void shortcutDeactivated(const QString &shortcutName, qlonglong timestamp, const QVariantMap &options);
 
 private:
     const QString m_token;
@@ -92,7 +92,7 @@ public Q_SLOTS:
     void ConfigureShortcuts(const QDBusObjectPath &session_handle, const QString &parent_window, const QVariantMap &options);
 
 Q_SIGNALS:
-    void Activated(const QDBusObjectPath &session_handle, const QString &shortcutId, quint64 timestamp, const QVariantMap &unused = {});
-    void Deactivated(const QDBusObjectPath &session_handle, const QString &shortcutId, quint64 timestamp, const QVariantMap &unused = {});
+    void Activated(const QDBusObjectPath &session_handle, const QString &shortcutId, quint64 timestamp, const QVariantMap &options);
+    void Deactivated(const QDBusObjectPath &session_handle, const QString &shortcutId, quint64 timestamp, const QVariantMap &options);
     void ShortcutsChanged(const QDBusObjectPath &session_handle, const Shortcuts &shortcuts);
 };
