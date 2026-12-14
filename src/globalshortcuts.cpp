@@ -394,10 +394,6 @@ void GlobalShortcutsSession::setActions(const QList<ShortcutInfo> &shortcuts)
     }
 
     for (const auto &shortcut : shortcuts) {
-        if (shortcut.id.isEmpty()) {
-            qCWarning(XdgDesktopPortalKdeGlobalShortcuts) << "Shortcut without id" << "for" << componentName();
-            continue;
-        }
         if (shortcut.description.isEmpty()) {
             qCWarning(XdgDesktopPortalKdeGlobalShortcuts) << "Shortcut without name or description" << shortcut.id << "for" << componentName();
             continue;
