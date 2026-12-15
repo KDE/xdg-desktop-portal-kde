@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the xdg-desktop-portal-kde package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 01:04+0000\n"
-"PO-Revision-Date: 2026-11-20 15:14+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -805,7 +806,7 @@ msgstr "Izvēlieties ar „%1“ kopīgojamos ekrānus:"
 #: src/screenchooserdialog.cpp:214
 #, kde-format
 msgid "Choose a screen to share with an unidentifiable application:"
-msgstr "Izvēlieties ekrānu, kuru koplietot ar neidentificējamu programmu:"
+msgstr "Izvēlieties ekrānu, kuru kopīgot ar neidentificējamu programmu:"
 
 #: src/screenchooserdialog.cpp:216
 #, kde-format
@@ -868,7 +869,7 @@ msgstr "Izvēlieties, ko kopīgot ar „%1“:"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Only share anything if you know which application made the request."
-msgstr "Koplietojiet tikai tad, ja zināt, kura programma to ir pieprasījusi."
+msgstr "Kopīgojiet tikai tad, ja zināt, kura programma to ir pieprasījusi."
 
 #: src/ScreenChooserDialog.qml:121
 #, kde-format
@@ -1025,7 +1026,7 @@ msgstr "Neļaut"
 #, kde-format
 msgctxt "@title"
 msgid "Share user info with %1?"
-msgstr "Vai koplietot lietotāja informāciju ar „%1“?"
+msgstr "Vai kopīgot lietotāja informāciju ar „%1“?"
 
 #: src/userinfodialog.cpp:56
 #, kde-kuit-format
