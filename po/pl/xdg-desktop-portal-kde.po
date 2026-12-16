@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-07-11 16:54+0200\n"
 "Last-Translator: davro <david.brwinow@gmail.com>\n"
 "Language-Team: pl\n"
@@ -270,7 +270,7 @@ msgstr "Zapisz plik"
 msgid "Open"
 msgstr "Otwórz"
 
-#: src/globalshortcuts.cpp:107
+#: src/globalshortcuts.cpp:105
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -281,7 +281,7 @@ msgstr ""
 "<application>%2</application>. Wprowadź go tu ponownie, aby nadpisać tę "
 "akcję."
 
-#: src/globalshortcuts.cpp:114
+#: src/globalshortcuts.cpp:112
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -290,14 +290,14 @@ msgid ""
 msgstr ""
 "Skrót jest już przypisany do standardowej akcji <interface>%1</interface>."
 
-#: src/globalshortcuts.cpp:128
+#: src/globalshortcuts.cpp:126
 #, kde-kuit-format
 msgctxt "@info:tooltip %1 is a list of actions"
 msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "Skrót jest przypisany do wielu działań (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:506
+#: src/globalshortcuts.cpp:511
 #, kde-format
 msgid ", "
 msgstr ", "

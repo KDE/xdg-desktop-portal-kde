@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-11-01 21:52+0100\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -272,7 +272,7 @@ msgstr "Fájl mentése"
 msgid "Open"
 msgstr "Megnyitás"
 
-#: src/globalshortcuts.cpp:107
+#: src/globalshortcuts.cpp:105
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -283,7 +283,7 @@ msgstr ""
 "<interface>%1</interface> műveletéhez. Az újra megadása felülírja azt a "
 "műveletet."
 
-#: src/globalshortcuts.cpp:114
+#: src/globalshortcuts.cpp:112
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -293,7 +293,7 @@ msgstr ""
 "A gyorsbillentyű már hozzá van rendelve a(z) <interface>%1</interface> "
 "standard művelethez."
 
-#: src/globalshortcuts.cpp:128
+#: src/globalshortcuts.cpp:126
 #, kde-kuit-format
 msgctxt "@info:tooltip %1 is a list of actions"
 msgid ""
@@ -302,7 +302,7 @@ msgstr ""
 "A gyorsbillentyű több művelethez is hozzá van rendelve (<interface>%1</"
 "interface>)"
 
-#: src/globalshortcuts.cpp:506
+#: src/globalshortcuts.cpp:511
 #, kde-format
 msgid ", "
 msgstr ", "

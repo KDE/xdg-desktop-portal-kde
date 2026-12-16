@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-13 10:32+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -266,7 +266,7 @@ msgstr "Datnes saglabāšana"
 msgid "Open"
 msgstr "Atvērt"
 
-#: src/globalshortcuts.cpp:107
+#: src/globalshortcuts.cpp:105
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -277,7 +277,7 @@ msgstr ""
 "darbībai „<interface>%1</interface>“. Ievadiet to te vēlreiz, ja vēlaties šo "
 "darbību pārrakstīt."
 
-#: src/globalshortcuts.cpp:114
+#: src/globalshortcuts.cpp:112
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -286,14 +286,14 @@ msgid ""
 msgstr ""
 "Šī saīsne jau ir piešķirta standarta darbībai „<interface>%1</interface>“."
 
-#: src/globalshortcuts.cpp:128
+#: src/globalshortcuts.cpp:126
 #, kde-kuit-format
 msgctxt "@info:tooltip %1 is a list of actions"
 msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "Šī saīsne ir piešķirta vairākām darbībām („<interface>%1</interface>“)"
 
-#: src/globalshortcuts.cpp:506
+#: src/globalshortcuts.cpp:511
 #, kde-format
 msgid ", "
 msgstr ", "

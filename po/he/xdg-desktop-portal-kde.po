@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-11-19 10:06+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -257,7 +257,7 @@ msgstr "שמירת קובץ"
 msgid "Open"
 msgstr "פתיחה"
 
-#: src/globalshortcuts.cpp:107
+#: src/globalshortcuts.cpp:105
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -267,7 +267,7 @@ msgstr ""
 "קיצור המקשים כבר מוקצה לפעולה <interface>%1</interface> של <application>%2</"
 "application>. יש למלא אותו כאן מחדש כדי לדרוס את הפעולה הזאת."
 
-#: src/globalshortcuts.cpp:114
+#: src/globalshortcuts.cpp:112
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -275,14 +275,14 @@ msgid ""
 "action."
 msgstr "קיצור המקשים כבר מוקצה לפעולה הרגילה של <interface>%1</interface>."
 
-#: src/globalshortcuts.cpp:128
+#: src/globalshortcuts.cpp:126
 #, kde-kuit-format
 msgctxt "@info:tooltip %1 is a list of actions"
 msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "קיצור המקשים מוקצה למספר פעולות (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:506
+#: src/globalshortcuts.cpp:511
 #, kde-format
 msgid ", "
 msgstr ", "

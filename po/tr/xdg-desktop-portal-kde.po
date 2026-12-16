@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-11-23 18:16+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -263,7 +263,7 @@ msgstr "Dosyayı Kaydet"
 msgid "Open"
 msgstr "Aç"
 
-#: src/globalshortcuts.cpp:107
+#: src/globalshortcuts.cpp:105
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -274,7 +274,7 @@ msgstr ""
 "<interface>%1</interface> eylemine atanmış. Bu eylemi geçersiz kılmak için "
 "burada yeniden girin."
 
-#: src/globalshortcuts.cpp:114
+#: src/globalshortcuts.cpp:112
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -283,14 +283,14 @@ msgid ""
 msgstr ""
 "Bu kısayol, hâlihazırda <interface>%1</interface> standart eylemine atanmış."
 
-#: src/globalshortcuts.cpp:128
+#: src/globalshortcuts.cpp:126
 #, kde-kuit-format
 msgctxt "@info:tooltip %1 is a list of actions"
 msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "Bu kısayol, birden çok eyleme atanmış (<interface>%1</interface>)."
 
-#: src/globalshortcuts.cpp:506
+#: src/globalshortcuts.cpp:511
 #, kde-format
 msgid ", "
 msgstr ", "

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-03 01:04+0000\n"
+"POT-Creation-Date: 2026-12-16 01:06+0000\n"
 "PO-Revision-Date: 2026-12-05 14:15+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: lt\n"
@@ -264,7 +264,7 @@ msgstr "Įrašyti failą"
 msgid "Open"
 msgstr "Atverti"
 
-#: src/globalshortcuts.cpp:107
+#: src/globalshortcuts.cpp:105
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -275,7 +275,7 @@ msgstr ""
 "programoje <application>%2</application>. Įveskite jį čia iš naujo, norėdami "
 "tą veiksmą nustelbti."
 
-#: src/globalshortcuts.cpp:114
+#: src/globalshortcuts.cpp:112
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -285,7 +285,7 @@ msgstr ""
 "Spartusis klavišas jau yra priskirtas standartiniam veiksmui <interface>%1</"
 "interface>."
 
-#: src/globalshortcuts.cpp:128
+#: src/globalshortcuts.cpp:126
 #, kde-kuit-format
 msgctxt "@info:tooltip %1 is a list of actions"
 msgid ""
@@ -294,7 +294,7 @@ msgstr ""
 "Spartusis klavišas yra priskirtas keliems veiksmams (<interface>%1</"
 "interface>)"
 
-#: src/globalshortcuts.cpp:506
+#: src/globalshortcuts.cpp:511
 #, kde-format
 msgid ", "
 msgstr ", "
