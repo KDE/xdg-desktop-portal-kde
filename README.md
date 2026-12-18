@@ -20,4 +20,6 @@ $ make install
 
 ## Testing xdg-desktop-portal-kde
 
+Replace an existing running instance by invoking `$PREFIX/lib/libexec/xdg-desktop-portal-kde --replace`. You can also `systemctl restart --user xdg-desktop-portal` to make sure the upstream service retains no session state.
+
 The repository [xdg-portal-test-kde](https://invent.kde.org/libraries/xdg-portal-test-kde) contains a simple test application.
