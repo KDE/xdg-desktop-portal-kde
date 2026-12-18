@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -22,12 +22,12 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Toms Trasūns"
+msgstr "Toms Trasūns, Rihards Priedītis"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "toms.trasuns@posteo.net"
+msgstr "toms.trasuns@posteo.net, rprieditis@gmail.com"
 
 #: src/accessdialog.cpp:26
 #, kde-format
@@ -80,7 +80,7 @@ msgstr "Rādīt visas instalētās programmas"
 #, kde-format
 msgctxt "@action:button"
 msgid "Choose Other…"
-msgstr "Izvēlēties citu..."
+msgstr "Izvēlēties citu…"
 
 #: src/AppChooserDialog.qml:197
 #, kde-kuit-format
@@ -235,7 +235,7 @@ msgstr "Pieprasīts palaidējs"
 #, kde-format
 msgctxt "@action edit launcher name/icon"
 msgid "Edit Info…"
-msgstr "Rediģēt informāciju..."
+msgstr "Rediģēt informāciju…"
 
 #: src/DynamicLauncherDialog.qml:106
 #, kde-format
@@ -275,7 +275,7 @@ msgid ""
 msgstr ""
 "Šī saīsne jau ir piešķirta programmas „<application>%2</application>“ "
 "darbībai „<interface>%1</interface>“. Ievadiet to te vēlreiz, ja vēlaties šo "
-"darbību pārrakstīt."
+"darbību pārdefinēt."
 
 #: src/globalshortcuts.cpp:112
 #, kde-kuit-format
@@ -1064,13 +1064,14 @@ msgstr "Kopīgot"
 #, kde-format
 msgctxt "@title:window"
 msgid "Wallpaper Change Requested"
-msgstr "Pieprasīta darbvirsmas tapetes nomaiņa"
+msgstr "Pieprasīta darbvirsmas fona attēla nomaiņa"
 
 #: src/WallpaperDialog.qml:25
 #, kde-format
 msgctxt "@info"
 msgid "Allow an unidentifiable application to change the desktop wallpaper?"
-msgstr "Vai atļaut neidentificējamai programmai nomainīt darbvirsmas tapeti?"
+msgstr ""
+"Vai atļaut neidentificējamai programmai nomainīt darbvirsmas fona attēlu?"
 
 #: src/WallpaperDialog.qml:27
 #, kde-format
@@ -1078,7 +1079,8 @@ msgctxt "@info"
 msgid ""
 "Allow an unidentifiable application to change the lock screen wallpaper?"
 msgstr ""
-"Vai atļaut neidentificējamai programmai nomainīt slēgšanas ekrāna tapeti?"
+"Vai atļaut neidentificējamai programmai nomainīt slēgšanas ekrāna fona "
+"attēlu?"
 
 #: src/WallpaperDialog.qml:29
 #, kde-format
@@ -1088,25 +1090,25 @@ msgid ""
 "wallpapers?"
 msgstr ""
 "Vai atļaut neidentificējamai programmai nomainīt darbvirsmas un slēgšanas "
-"ekrāna tapeti?"
+"ekrāna fona attēlus?"
 
 #: src/WallpaperDialog.qml:34
 #, kde-format
 msgctxt "@info %1 is the application name"
 msgid "Allow %1 to change the desktop wallpaper?"
-msgstr "Vai atļaut „%1“ nomainīt darbvirsmas tapeti?"
+msgstr "Vai atļaut „%1“ nomainīt darbvirsmas fona attēlu?"
 
 #: src/WallpaperDialog.qml:36
 #, kde-format
 msgctxt "@info %1 is the application name"
 msgid "Allow %1 to change the lock screen wallpaper?"
-msgstr "Vai atļaut „%1“ nomainīt slēgšanas ekrāna tapeti?"
+msgstr "Vai atļaut „%1“ nomainīt slēgšanas ekrāna fona attēlu?"
 
 #: src/WallpaperDialog.qml:38
 #, kde-format
 msgctxt "@info %1 is the application name"
 msgid "Allow %1 to change desktop and lock screen wallpapers?"
-msgstr "Vai atļaut „%1“ nomainīt darbvirsmas un slēgšanas ekrāna tapeti?"
+msgstr "Vai atļaut „%1“ nomainīt darbvirsmas un slēgšanas ekrāna fona attēlus?"
 
 #: src/WallpaperDialog.qml:55
 #, kde-format
