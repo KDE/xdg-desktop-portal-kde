@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-20 01:05+0000\n"
 "PO-Revision-Date: 2026-09-19 08:08+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -302,7 +302,7 @@ msgid ""
 msgstr ""
 "Lasterbidea ekintza anizkoitzetara esleituta dago (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:511
+#: src/globalshortcuts.cpp:525
 #, kde-format
 msgid ", "
 msgstr ", "

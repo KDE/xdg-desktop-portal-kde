@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-20 01:05+0000\n"
 "PO-Revision-Date: 2026-11-19 10:20+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -295,7 +295,7 @@ msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "Скорочення пов'язано із декількома діями (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:511
+#: src/globalshortcuts.cpp:525
 #, kde-format
 msgid ", "
 msgstr ", "

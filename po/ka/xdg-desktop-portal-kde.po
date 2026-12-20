@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-20 01:05+0000\n"
 "PO-Revision-Date: 2026-11-28 04:55+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -291,7 +291,7 @@ msgid ""
 msgstr ""
 "ეს მალსახმობი მინიჭებულია ერთზე მეტ ქმედებაზე (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:511
+#: src/globalshortcuts.cpp:525
 #, kde-format
 msgid ", "
 msgstr ", "

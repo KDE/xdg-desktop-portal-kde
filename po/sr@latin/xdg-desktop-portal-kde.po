@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-20 01:05+0000\n"
 "PO-Revision-Date: 2026-11-19 17:02+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -292,7 +292,7 @@ msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "Prečica je dodeljena većem broju radnji (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:511
+#: src/globalshortcuts.cpp:525
 #, kde-format
 msgid ", "
 msgstr ", "

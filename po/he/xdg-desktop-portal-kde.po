@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:06+0000\n"
+"POT-Creation-Date: 2026-12-20 01:05+0000\n"
 "PO-Revision-Date: 2026-11-19 10:06+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -282,7 +282,7 @@ msgid ""
 "The shortcut is assigned to multiple actions (<interface>%1</interface>)"
 msgstr "קיצור המקשים מוקצה למספר פעולות (<interface>%1</interface>)"
 
-#: src/globalshortcuts.cpp:511
+#: src/globalshortcuts.cpp:525
 #, kde-format
 msgid ", "
 msgstr ", "
