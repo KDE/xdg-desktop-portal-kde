@@ -49,6 +49,7 @@ Name[sr@latin]=Portal
 Name[sv]=Portal
 Name[tr]=Portal
 Name[uk]=Портал
+Name[uz]=Portal
 Name[zh_CN]=系统门户
 Name[zh_TW]=Portal
 Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/xdg-desktop-portal-kde
