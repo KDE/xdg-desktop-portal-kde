@@ -4,6 +4,8 @@
  * SPDX-FileCopyrightText: 2022 Aleix Pol <apol@kde.org>
  */
 
+#pragma once
+
 #include <QDBusArgument>
 #include <QString>
 #include <QVariantMap>
