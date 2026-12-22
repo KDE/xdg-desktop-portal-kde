@@ -27,12 +27,12 @@ Kirigami.AbstractCard {
     required property bool exclusive
     /*! The count of synthetic outputs in the model this delegate belongs to */
     required property int syntheticCount
+    /*! PipeWire object serial for this output's wallpaper window */
+    required property var wallpaperObjectSerial
     /*! Whether this delegate is presenting an output (i.e. screen) rather than a window */
     required property bool isOutput
     /*! The geometry of the output or window. Primarily for mapping tasks to outputs. */
     required property rect geometry
-    /*! The background image to use for the card. Should only be set for outputs! Applied via onCompleted. */
-    required property url backgroundImage
     /*! Whether show a resolution picker, only applies ot synthetic items */
     required property bool showResolutionPicker
     property size pickedResolution: showResolutionPicker ? resolutionCombobox.currentValue : Qt.size(-1, -1)
@@ -74,15 +74,38 @@ Kirigami.AbstractCard {
         id: outputBackgroundComponent
 
         Item {
-            // A blurred translucent wallpaper as primary background.
-            Kirigami.ShadowedImage {
-                id: wallpaperImage
+            id: wallpaperBackground
 
+            layer.enabled: true
+            layer.smooth: true
+            layer.effect: Kirigami.ShadowedTexture {
+                width: wallpaperBackground.width
+                height: wallpaperBackground.height
+                color: "transparent"
+                radius: Kirigami.Units.cornerRadius
+                shadow.size: 1
+                border.color: Kirigami.ColorUtils.linearInterpolation(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, Kirigami.Theme.frameContrast)
+                border.width: 1
+            }
+
+            Rectangle {
                 anchors.fill: parent
                 radius: Kirigami.Units.cornerRadius
+                color: Kirigami.Theme.backgroundColor
+            }
 
-                fillMode: Image.PreserveAspectCrop
-                source: root.backgroundImage
+            PipeWire.PipeWireSourceItem {
+                id: wallpaperSourceItem
+
+                readonly property bool hasStreamSize: streamSize.width > 0 && streamSize.height > 0
+                readonly property real scaleToFill: hasStreamSize
+                    ? Math.max(parent.width / streamSize.width, parent.height / streamSize.height)
+                    : 1
+
+                anchors.centerIn: parent
+                width: hasStreamSize ? streamSize.width * scaleToFill : parent.width
+                height: hasStreamSize ? streamSize.height * scaleToFill : parent.height
+                objectSerial: root.wallpaperObjectSerial
 
                 opacity: {
                     if (root.checked) {
@@ -94,24 +117,12 @@ Kirigami.AbstractCard {
                     return 0.20
                 }
 
-                layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software
+                layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software && ready
                 layer.effect: MultiEffect {
                     blurEnabled: true
                     blur: 1.0
                     blurMax: 32
                 }
-            }
-
-            // Above the wallpaper is a rectangle with just a border. The border of the wallpaper would get blurred too
-            // if these were combined!
-            Kirigami.ShadowedImage {
-                anchors.fill: wallpaperImage
-                radius: wallpaperImage.radius
-
-                shadow.size: 1
-                border.color: Kirigami.ColorUtils.linearInterpolation(Kirigami.Theme.backgroundColor, Kirigami.Theme.textColor, Kirigami.Theme.frameContrast)
-                border.width: 1
-                color: "transparent"
             }
         }
     }
@@ -392,11 +403,11 @@ Kirigami.AbstractCard {
 
     Component.onCompleted: {
         // Awkwardly apply a conditional background. By default we want the default impl for the card background
-        // for highlighting logic etc. But! When we have a background image we want to use that instead.
+        // for highlighting logic etc. But! When we have a wallpaper stream we want to use that instead.
         // So we store the default background and then conditionally apply one or the other.
         const defaultBackground = background
         background = Qt.binding(function () {
-            if (isOutput && !synthetic && backgroundImage && backgroundImage !== "") {
+            if (isOutput && !synthetic && wallpaperObjectSerial) {
                 return outputBackgroundComponent.createObject(null) as Item
             }
             return defaultBackground

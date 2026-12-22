@@ -9,10 +9,7 @@
 #include <QAbstractListModel>
 #include <QScreen>
 #include <QSet>
-#include <QUrl>
 #include <QtQmlIntegration/qqmlintegration.h>
-
-class QTemporaryFile;
 
 class Output
 {
@@ -27,18 +24,12 @@ public:
         Region,
     };
 
-    Output(OutputType outputType,
-           QScreen *screen,
-           const QString &display,
-           const QString &uniqueId,
-           const QString &name,
-           const std::shared_ptr<QTemporaryFile> &temporaryFile)
+    Output(OutputType outputType, QScreen *screen, const QString &display, const QString &uniqueId, const QString &name)
         : m_outputType(outputType)
         , m_screen(screen)
         , m_display(display)
         , m_uniqueId(uniqueId)
         , m_name(name)
-        , m_temporaryFile(temporaryFile)
     {
     }
 
@@ -71,16 +62,14 @@ public:
         return m_outputType;
     }
 
-    /*! Returns the image associated with the output (may be isNull() if it is unknown)*/
-    [[nodiscard]] QUrl imageUrl() const
+    [[nodiscard]] QString wallpaperWindowUuid() const
     {
-        return m_image;
+        return m_wallpaperWindowUuid;
     }
 
-    /*! Sets a new image. Don't forget to update the model! */
-    void setImage(const QUrl &image)
+    void setWallpaperWindowUuid(const QString &uuid)
     {
-        m_image = image;
+        m_wallpaperWindowUuid = uuid;
     }
 
 private:
@@ -89,8 +78,7 @@ private:
     QString m_display;
     QString m_uniqueId;
     QString m_name;
-    QUrl m_image;
-    std::shared_ptr<QTemporaryFile> m_temporaryFile;
+    QString m_wallpaperWindowUuid;
 };
 
 class OutputsModel : public QAbstractListModel
@@ -118,7 +106,7 @@ public:
         IsSyntheticRole,
         DescriptionRole,
         GeometryRole,
-        ImageUrlRole,
+        WallpaperWindowUuidRole,
         IdRole,
     };
     Q_ENUM(Roles)

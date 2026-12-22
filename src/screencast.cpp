@@ -357,7 +357,7 @@ void ScreenCastPortal::Start(const QDBusObjectPath &handle,
                     if (auto it = std::ranges::find(outputsView, outputUniqueId, &Output::uniqueId); it != outputsView.end()) {
                         selectedOutputs << *it;
                     } else if (outputUniqueId == "Workspace"_L1) {
-                        selectedOutputs << Output{Output::Workspace, nullptr, i18n("Share full Workspace"), u"Workspace"_s, {}, nullptr};
+                        selectedOutputs << Output{Output::Workspace, nullptr, i18n("Share full Workspace"), u"Workspace"_s, {}};
                     }
                 }
                 valid = selectedOutputs.count() == restoreOutputs.count();

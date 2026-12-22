@@ -47,6 +47,7 @@ Kirigami.CardsLayout {
             checked: model.checked === Qt.Checked
             showResolutionPicker: model.uniqueId === "Virtual"
             objectSerial: waylandItem.objectSerial
+            wallpaperObjectSerial: wallpaperScreencastingRequest.objectSerial
             syntheticCount: {
                 let model = repeater.model.sourceModel
                 if (model instanceof OutputsModel) {
@@ -56,7 +57,6 @@ Kirigami.CardsLayout {
             }
             isOutput: repeater.model.sourceModel instanceof OutputsModel
             geometry: model.geometry ?? Qt.rect(0, 0, 0, 0)
-            backgroundImage: model.imageUrl ?? ""
 
             activeFocusOnTab: true
             highlighted: activeFocus
@@ -72,6 +72,11 @@ Kirigami.CardsLayout {
                 id: waylandItem
                 outputName: delegate.model.name
                 uuid: delegate.model.Uuid
+            }
+
+            TaskManager.ScreencastingRequest {
+                id: wallpaperScreencastingRequest
+                uuid: delegate.isOutput ? delegate.model.wallpaperWindowUuid ?? "" : ""
             }
 
             // Only active if this is a multi-select dialog
