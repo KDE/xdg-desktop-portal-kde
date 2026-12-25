@@ -221,6 +221,13 @@ public:
         qDBusRegisterMetaType<AccentColorArray>();
         connect(qGuiApp, &QGuiApplication::paletteChanged, this, &FdoAppearanceSettings::onPaletteChanged);
 
+        QDBusConnection::sessionBus().connect(QString(),
+                                              QStringLiteral("/KGlobalSettings"),
+                                              QStringLiteral("org.kde.KGlobalSettings"),
+                                              QStringLiteral("notifyChange"),
+                                              this,
+                                              SLOT(globalSettingChanged(int,int)));
+
         m_kdeglobalsWatcher = KConfigWatcher::create(KSharedConfig::openConfig(u"kdeglobals"_s));
         connect(m_kdeglobalsWatcher.get(), &KConfigWatcher::configChanged, this, &FdoAppearanceSettings::kdeglobalsChanged);
     }
@@ -298,6 +305,16 @@ private Q_SLOTS:
     {
         Q_EMIT settingChanged(group(), colorScheme, readFdoColorScheme());
         Q_EMIT settingChanged(group(), accentColor, readAccentColor());
+    }
+    
+    void globalSettingChanged(int type, int arg)
+    {
+        Q_UNUSED(arg);
+
+        if (type == 0) { // PaletteChanged
+            Q_EMIT settingChanged(group(), colorScheme, readFdoColorScheme());
+            Q_EMIT settingChanged(group(), accentColor, readAccentColor());
+        }
     }
 
     void kdeglobalsChanged(const KConfigGroup &configGroup, const QByteArrayList &names)
