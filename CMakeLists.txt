@@ -44,7 +44,6 @@ find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS
     Qml
     Test
 )
-find_package(Qt6 ${QT_MIN_VERSION} CONFIG REQUIRED COMPONENTS WaylandClient)
 
 find_package(Qt6GuiPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)
 find_package(Qt6PrintSupportPrivate ${QT_MIN_VERSION} REQUIRED NO_MODULE)
