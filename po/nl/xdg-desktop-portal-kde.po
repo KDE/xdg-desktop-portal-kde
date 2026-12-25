@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-03 03:08+0000\n"
-"PO-Revision-Date: 2026-11-21 12:31+0100\n"
+"PO-Revision-Date: 2026-12-24 15:33+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -599,7 +599,7 @@ msgstr "Links klikken en slepen"
 #, kde-format
 msgctxt "@title:window"
 msgid "Remote Desktop Not Available"
-msgstr "Bureaublad op afstand niet beschikbaar"
+msgstr "Extern bureaublad niet beschikbaar"
 
 #: src/remotedesktop.cpp:120
 #, kde-kuit-format
@@ -1167,7 +1167,7 @@ msgstr "Beginnen van screencasting is mislukt"
 #: src/waylandintegration.cpp:381
 #, kde-format
 msgid "Remote desktop"
-msgstr "Bureaublad op afstand"
+msgstr "Extern bureaublad"
 
 #~ msgctxt "@info"
 #~ msgid "Only allow if you know which application made the request."
