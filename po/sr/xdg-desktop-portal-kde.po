@@ -59,7 +59,7 @@ msgstr "Изаберите програм за отварање <filename>%1</fi
 msgctxt ""
 "Find some more apps that can open this content using the Discover app store"
 msgid "Find More in Discover…"
-msgstr "Нађи још у Oткривачу…"
+msgstr "Нађи још у Откривачу…"
 
 #: src/AppChooserDialog.qml:40
 #, kde-format
