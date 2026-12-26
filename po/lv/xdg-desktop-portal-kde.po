@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: xdg-desktop-portal-kde\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 01:05+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -44,13 +44,13 @@ msgstr "%1 datnes"
 #, kde-format
 msgctxt "@title:window"
 msgid "Choose Application"
-msgstr "Izvēlēties programmu"
+msgstr "Izvēlēties lietotni"
 
 #: src/appchooserdialog.cpp:48
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Choose an application to open <filename>%1</filename>"
-msgstr "Izvēlēties programmu, lai atvērtu <filename>%1</filename>"
+msgstr "Izvēlēties lietotni, lai atvērtu <filename>%1</filename>"
 
 #: src/AppChooserDialog.qml:35
 #, kde-format
@@ -69,12 +69,12 @@ msgstr "Atvērt"
 #, kde-format
 msgctxt "@option:check %1 is description of a file type, like 'PNG image'"
 msgid "Set as default app to open %1 files"
-msgstr "Iestatīt kā noklusējuma programmu „%1“ datņu atvēršanai"
+msgstr "Iestatīt kā noklusējuma lietotni „%1“ datņu atvēršanai"
 
 #: src/AppChooserDialog.qml:122
 #, kde-format
 msgid "Show All Installed Applications"
-msgstr "Rādīt visas instalētās programmas"
+msgstr "Rādīt visas instalētās lietotnes"
 
 #: src/AppChooserDialog.qml:135
 #, kde-format
@@ -86,13 +86,13 @@ msgstr "Izvēlēties citu…"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1<nl/><emphasis>Default app for this file type</emphasis>"
-msgstr "%1<nl/><emphasis>Noklusējuma programma šim datņu tipam</emphasis>"
+msgstr "%1<nl/><emphasis>Noklusējuma lietotne šim datņu tipam</emphasis>"
 
 #: src/AppChooserDialog.qml:199
 #, kde-kuit-format
 msgctxt "@info"
 msgid "%1<nl/><emphasis>Last used app for this file type</emphasis>"
-msgstr "%1<nl/><emphasis>Pēdējā izmantotā programma šim datņu tipam</emphasis>"
+msgstr "%1<nl/><emphasis>Pēdējā izmantotā lietotne šim datņu tipam</emphasis>"
 
 #: src/AppChooserDialog.qml:202
 #, kde-kuit-format
@@ -115,8 +115,7 @@ msgstr "Nav atbilstību"
 #, kde-kuit-format
 msgctxt "@info"
 msgid "No installed applications can open <filename>%1</filename>"
-msgstr ""
-"Neviena no instalētajām programmām nevar atvērt <filename>%1</filename>"
+msgstr "Neviena no instalētajām lietotnēm nevar atvērt <filename>%1</filename>"
 
 #: src/AppChooserDialog.qml:245
 #, kde-format
@@ -143,7 +142,7 @@ msgid ""
 "request, the application will quit when its last window is closed."
 msgstr ""
 "„%1“ vēlas turpināt darboties bez redzamiem logiem. Ja to neļausiet, "
-"programma izslēgsies pēc pēdējā loga aizvēršanas."
+"lietotne izslēgsies pēc pēdējā loga aizvēršanas."
 
 #: src/background.cpp:143 src/background.cpp:160
 #, kde-format
@@ -176,8 +175,8 @@ msgid ""
 "data loss if the application has any unsaved changes when it happens."
 msgstr ""
 "Šī darbība liks „%1“ aizvērties pēc pēdējā loga aizvēršanas. Tas var "
-"izraisīt datu zaudēšanu, ja aizvēršanās brīdī programmā ir kādas "
-"nesaglabātas izmaiņas."
+"izraisīt datu zaudēšanu, ja aizvēršanās brīdī lietotnē ir kādas nesaglabātas "
+"izmaiņas."
 
 #: src/background.cpp:161
 #, kde-format
@@ -206,8 +205,8 @@ msgid ""
 "A launcher to open the following website will appear in application "
 "launchers:"
 msgstr ""
-"Starp lietojumprogrammu palaidējiem būs redzams palaidējs šīs tīmekļa "
-"vietnes atvēršanai:"
+"Starp lietotņu palaidējiem būs redzams palaidējs šīs tīmekļa vietnes "
+"atvēršanai:"
 
 #: src/dynamiclauncher.cpp:95
 #, kde-format
@@ -216,8 +215,7 @@ msgid ""
 "A launcher to open the following application will appear in application "
 "launchers:"
 msgstr ""
-"Starp lietojumprogrammu palaidējiem būs redzams palaidējs šīs programmas "
-"atvēršanai:"
+"Starp lietotņu palaidējiem būs redzams palaidējs šīs lietotnes atvēršanai:"
 
 #: src/DynamicLauncherDialog.qml:73
 #, kde-format
@@ -273,7 +271,7 @@ msgid ""
 "The shortcut is already assigned to the action <interface>%1</interface> of "
 "<application>%2</application>. Re-enter it here to override that action."
 msgstr ""
-"Šī saīsne jau ir piešķirta programmas „<application>%2</application>“ "
+"Šī saīsne jau ir piešķirta lietotnes „<application>%2</application>“ "
 "darbībai „<interface>%1</interface>“. Ievadiet to te vēlreiz, ja vēlaties šo "
 "darbību pārdefinēt."
 
@@ -310,9 +308,9 @@ msgctxt "@info"
 msgid "An unidentifiable application wants to register the following shortcut."
 msgid_plural ""
 "An unidentifiable application wants to register the following %1 shortcuts."
-msgstr[0] "Šo %1 saīsni vēlas reģistrēt neidentificējama programma."
-msgstr[1] "Šīs %1 saīsnes vēlas reģistrēt neidentificējama programma."
-msgstr[2] "Šīs %1 saīsnes vēlas reģistrēt neidentificējama programma."
+msgstr[0] "Šo %1 saīsni vēlas reģistrēt neidentificējama lietotne."
+msgstr[1] "Šīs %1 saīsnes vēlas reģistrēt neidentificējama lietotne."
+msgstr[2] "Šīs %1 saīsnes vēlas reģistrēt neidentificējama lietotne."
 
 #: src/GlobalShortcutsDialog.qml:31
 #, kde-format
@@ -333,7 +331,7 @@ msgstr "Skatīt pārējās saīsnes…"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "View other shortcuts registered by this application"
-msgstr "Skatīt pārējās šīs programmas reģistrētās saīsnes"
+msgstr "Skatīt pārējās šīs lietotnes reģistrētās saīsnes"
 
 #: src/inputcapture.cpp:116
 #, kde-format
@@ -358,7 +356,7 @@ msgid ""
 "An unidentifiable application has taken over the pointer and keyboard. Press "
 "<shortcut>%1</shortcut> to stop this."
 msgstr ""
-"Neidentificējama programma ir pārņēmusi peles rādītāju un tastatūru. Lai to "
+"Neidentificējama lietotne ir pārņēmusi peles rādītāju un tastatūru. Lai to "
 "apturētu, spiediet <shortcut>%1</shortcut>."
 
 #: src/inputcapture.cpp:225
@@ -374,7 +372,7 @@ msgid ""
 "An unidentifiable application will be able to take over the pointer and "
 "keyboard in the future."
 msgstr ""
-"Neidentificējamai programmai būs ļauts nākotnē pārņemt peles rādītāju un "
+"Neidentificējamai lietotnei būs ļauts nākotnē pārņemt peles rādītāju un "
 "tastatūru."
 
 #: src/inputcapture.cpp:228
@@ -394,7 +392,7 @@ msgstr "Pieprasīta ievades tveršana"
 msgctxt "@info"
 msgid ""
 "An unidentifiable application wants to take over the pointer and keyboard."
-msgstr "Neidentificējama programma vēlas pārņemt peles rādītāju un tastatūru."
+msgstr "Neidentificējama lietotne vēlas pārņemt peles rādītāju un tastatūru."
 
 #: src/InputCaptureDialog.qml:21
 #, kde-format
@@ -410,9 +408,9 @@ msgid ""
 "pointer yourself or type on the keyboard.<nl/><nl/>Only allow if you know "
 "which application made the request."
 msgstr ""
-"Laikā, kad programma tver ievadi, jūs nevarēsiet rādītāju pārvietot vai "
+"Laikā, kad lietotne tver ievadi, jūs nevarēsiet rādītāju pārvietot vai "
 "rakstīt, lietojot tastatūru.<nl/><nl/>Atļaujiet tikai tad, ja zināt, kura "
-"programma lūdz to tvert."
+"lietotne lūdz to tvert."
 
 #: src/InputCaptureDialog.qml:24
 #, kde-format
@@ -421,7 +419,7 @@ msgid ""
 "While the application is capturing input, you will not be able to move the "
 "pointer yourself or type on the keyboard."
 msgstr ""
-"Laikā, kad programma tver ievadi, jūs nevarēsiet rādītāju pārvietot vai "
+"Laikā, kad lietotne tver ievadi, jūs nevarēsiet rādītāju pārvietot vai "
 "rakstīt, lietojot tastatūru."
 
 #: src/InputCaptureDialog.qml:29 src/RemoteDesktopDialog.qml:32
@@ -429,7 +427,7 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "Allow the application to do this without asking next time"
-msgstr "Atļaut programmai to darīt un nākamreiz nelūgt atļauju"
+msgstr "Atļaut lietotnei to darīt un nākamreiz nelūgt atļauju"
 
 #: src/InputCaptureDialog.qml:36
 #, kde-format
@@ -626,8 +624,7 @@ msgstr "Pieprasīta attālā vadība"
 #, kde-format
 msgctxt "@info"
 msgid "Allow an unidentifiable application to gain remote control privileges?"
-msgstr ""
-"Vai atļaut neidentificējamai programmai iegūt attālās vadības tiesības?"
+msgstr "Vai atļaut neidentificējamai lietotnei iegūt attālās vadības tiesības?"
 
 #: src/remotedesktopdialog.cpp:43
 #, kde-format
@@ -640,13 +637,13 @@ msgstr "Vai atļaut „%1“ iegūt attālās vadības tiesības?"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Only allow if you know which application made the request."
-msgstr "Atļaujiet tikai tad, ja zināt, kura programma izteica lūgumu."
+msgstr "Atļaujiet tikai tad, ja zināt, kura lietotne izteica lūgumu."
 
 #: src/remotedesktopdialog.cpp:56
 #, kde-format
 msgctxt "@info"
 msgid "The application will be able to:"
-msgstr "Programma spēs:"
+msgstr "Lietotne spēs:"
 
 #: src/remotedesktopdialog.cpp:56
 #, kde-format
@@ -682,7 +679,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info"
 msgid "An unidentifiable application is exercising remote control privileges:"
-msgstr "Neidentificējama programma izmanto attālās vadības tiesības:"
+msgstr "Neidentificējama lietotne izmanto attālās vadības tiesības:"
 
 #: src/remotedesktopdialog.cpp:73
 #, kde-format
@@ -741,10 +738,9 @@ msgid ""
 "ensure you are running a Wayland session with a compatible window manager "
 "such as KWin."
 msgstr ""
-"Lietojumprogramma „<application>%1</application>“ mēģināja uzsākt ekrāna "
-"kopīgošanas sesiju, tomēr ekrāna kopīgošana šajā sistēmā nav pieejama. "
-"Pārliecinieties, ka darbināt „Wayland“ sesiju ar saderīgu logu pārvaldnieku, "
-"piemēram, „KWin“."
+"Lietotne „<application>%1</application>“ mēģināja uzsākt ekrāna kopīgošanas "
+"sesiju, tomēr ekrāna kopīgošana šajā sistēmā nav pieejama. Pārliecinieties, "
+"ka darbināt „Wayland“ sesiju ar saderīgu logu pārvaldnieku, piemēram, „KWin“."
 
 #: src/screencast.cpp:191
 #, kde-kuit-format
@@ -754,9 +750,9 @@ msgid ""
 "sharing session but screen sharing is not available in X11 sessions. Please "
 "switch to a Wayland session and try again."
 msgstr ""
-"Lietojumprogramma „<application>%1</application>“ mēģināja palaist ekrāna "
-"kopīgošanas sesiju, tomēr X11 neatbalsta ekrāna kopīgošanu. Pārslēdzieties "
-"uz „Wayland“ sesiju un mēģiniet vēlreiz."
+"Lietotne „<application>%1</application>“ mēģināja palaist ekrāna kopīgošanas "
+"sesiju, tomēr X11 neatbalsta ekrāna kopīgošanu. Pārslēdzieties uz „Wayland“ "
+"sesiju un mēģiniet vēlreiz."
 
 #: src/screencast.cpp:304
 #, kde-format
@@ -786,7 +782,7 @@ msgstr "Ekrāna ierakstīšana"
 #: src/screenchooserdialog.cpp:201
 #, kde-format
 msgid "Share this screen with an unidentifiable application?"
-msgstr "Vai kopīgot šo ekrānu ar neidentificējamu programmu?"
+msgstr "Vai kopīgot šo ekrānu ar neidentificējamu lietotni?"
 
 #: src/screenchooserdialog.cpp:203
 #, kde-format
@@ -796,7 +792,7 @@ msgstr "Vai kopīgot šo ekrānu ar „%1“?"
 #: src/screenchooserdialog.cpp:208
 #, kde-format
 msgid "Choose screens to share with an unidentifiable application:"
-msgstr "Izvēlieties ekrānus, kurus kopīgot ar neidentificēto programmu:"
+msgstr "Izvēlieties ekrānus, kurus kopīgot ar neidentificēto lietotni:"
 
 #: src/screenchooserdialog.cpp:210
 #, kde-format
@@ -806,7 +802,7 @@ msgstr "Izvēlieties ar „%1“ kopīgojamos ekrānus:"
 #: src/screenchooserdialog.cpp:214
 #, kde-format
 msgid "Choose a screen to share with an unidentifiable application:"
-msgstr "Izvēlieties ekrānu, kuru kopīgot ar neidentificējamu programmu:"
+msgstr "Izvēlieties ekrānu, kuru kopīgot ar neidentificējamu lietotni:"
 
 #: src/screenchooserdialog.cpp:216
 #, kde-format
@@ -816,7 +812,7 @@ msgstr "Izvēlieties ar „%1“ kopīgojamo ekrānu:"
 #: src/screenchooserdialog.cpp:225
 #, kde-format
 msgid "Share this window with an unidentifiable application?"
-msgstr "Vai kopīgot šo logu ar neidentificējamo programmu?"
+msgstr "Vai kopīgot šo logu ar neidentificējamo lietotni?"
 
 #: src/screenchooserdialog.cpp:227
 #, kde-format
@@ -826,7 +822,7 @@ msgstr "Vai kopīgot šo logu ar „%1“?"
 #: src/screenchooserdialog.cpp:232
 #, kde-format
 msgid "Choose windows to share with an unidentifiable application:"
-msgstr "Izvēlieties logus, kurus kopīgot ar neidentificējamo programmu:"
+msgstr "Izvēlieties logus, kurus kopīgot ar neidentificējamo lietotni:"
 
 #: src/screenchooserdialog.cpp:234
 #, kde-format
@@ -836,7 +832,7 @@ msgstr "Izvēlieties logus, kurus kopīgot ar „%1“:"
 #: src/screenchooserdialog.cpp:238
 #, kde-format
 msgid "Choose a window to share with an unidentifiable application:"
-msgstr "Izvēlieties logu, kuru kopīgot ar neidentificējamo programmu:"
+msgstr "Izvēlieties logu, kuru kopīgot ar neidentificējamo lietotni:"
 
 #: src/screenchooserdialog.cpp:240
 #, kde-format
@@ -848,7 +844,7 @@ msgstr "Izvēlieties logu, kuru kopīgot ar „%1“:"
 msgid ""
 "Create a new virtual display to share with an unidentifiable application:"
 msgstr ""
-"Izveidot jaunu virtuālo displeju, ko kopīgot ar neidentificējamo programmu:"
+"Izveidot jaunu virtuālo displeju, ko kopīgot ar neidentificējamo lietotni:"
 
 #: src/screenchooserdialog.cpp:249
 #, kde-format
@@ -858,7 +854,7 @@ msgstr "Izveidot jaunu virtuālo displeju, ko kopīgot ar „%1“:"
 #: src/screenchooserdialog.cpp:255
 #, kde-format
 msgid "Choose what to share with an unidentifiable application:"
-msgstr "Izvēlieties, ko kopīgot ar neidentificējamo programmu:"
+msgstr "Izvēlieties, ko kopīgot ar neidentificējamo lietotni:"
 
 #: src/screenchooserdialog.cpp:257
 #, kde-format
@@ -869,7 +865,7 @@ msgstr "Izvēlieties, ko kopīgot ar „%1“:"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Only share anything if you know which application made the request."
-msgstr "Kopīgojiet tikai tad, ja zināt, kura programma to ir pieprasījusi."
+msgstr "Kopīgojiet tikai tad, ja zināt, kura lietotne to ir pieprasījusi."
 
 #: src/ScreenChooserDialog.qml:121
 #, kde-format
@@ -920,7 +916,7 @@ msgstr "Pieprasīts uzņemt ekrānattēlu"
 #, kde-format
 msgctxt "@info"
 msgid "Allow an unidentifiable application to take a screenshot?"
-msgstr "Vai atļaut neidentificējamai programmai uzņemt ekrānattēlu?"
+msgstr "Vai atļaut neidentificējamai lietotnei uzņemt ekrānattēlu?"
 
 #: src/ScreenshotDialog.qml:29
 #, kde-format
@@ -997,9 +993,9 @@ msgctxt "@info"
 msgid "Allow an unidentifiable application to access the following device?"
 msgid_plural ""
 "Allow an unidentifiable application to access the following devices?"
-msgstr[0] "Vai atļaut neidentificējamai programmai piekļūt šai ierīcei?"
-msgstr[1] "Vai atļaut neidentificējamai programmai piekļūt šīm ierīcēm?"
-msgstr[2] "Vai atļaut neidentificējamai programmai piekļūt šīm ierīcēm?"
+msgstr[0] "Vai atļaut neidentificējamai lietotnei piekļūt šai ierīcei?"
+msgstr[1] "Vai atļaut neidentificējamai lietotnei piekļūt šīm ierīcēm?"
+msgstr[2] "Vai atļaut neidentificējamai lietotnei piekļūt šīm ierīcēm?"
 
 #: src/UsbDialog.qml:24
 #, kde-format
@@ -1035,8 +1031,8 @@ msgid ""
 "The application will be able to see your username, full name, and profile "
 "picture.<nl/><nl/>The application did not provide a reason."
 msgstr ""
-"Programma varēs redzēt jūsu lietotājvārdu, pilnu vārdu un profila attēlu.<nl/"
-"><nl/>Programma nenorādīja, kāpēc tai tas jāredz."
+"Lietotne varēs redzēt jūsu lietotājvārdu, pilnu vārdu un profila attēlu.<nl/"
+"><nl/>Lietotne nenorādīja, kāpēc tai tas jāredz."
 
 #: src/userinfodialog.cpp:57
 #, kde-kuit-format
@@ -1045,7 +1041,7 @@ msgid ""
 "The application will be able to see your username, full name, and profile "
 "picture.<nl/><nl/>Reason: “%1”"
 msgstr ""
-"Programma varēs redzēt jūsu lietotājvārdu, pilnu vārdu un profila attēlu.<nl/"
+"Lietotne varēs redzēt jūsu lietotājvārdu, pilnu vārdu un profila attēlu.<nl/"
 "><nl/>Iemesls: „%1“"
 
 #: src/UserInfoDialog.qml:19
@@ -1071,7 +1067,7 @@ msgstr "Pieprasīta darbvirsmas fona attēla nomaiņa"
 msgctxt "@info"
 msgid "Allow an unidentifiable application to change the desktop wallpaper?"
 msgstr ""
-"Vai atļaut neidentificējamai programmai nomainīt darbvirsmas fona attēlu?"
+"Vai atļaut neidentificējamai lietotnei nomainīt darbvirsmas fona attēlu?"
 
 #: src/WallpaperDialog.qml:27
 #, kde-format
@@ -1079,8 +1075,7 @@ msgctxt "@info"
 msgid ""
 "Allow an unidentifiable application to change the lock screen wallpaper?"
 msgstr ""
-"Vai atļaut neidentificējamai programmai nomainīt slēgšanas ekrāna fona "
-"attēlu?"
+"Vai atļaut neidentificējamai lietotnei nomainīt slēgšanas ekrāna fona attēlu?"
 
 #: src/WallpaperDialog.qml:29
 #, kde-format
@@ -1089,7 +1084,7 @@ msgid ""
 "Allow an unidentifiable application to change desktop and lock screen "
 "wallpapers?"
 msgstr ""
-"Vai atļaut neidentificējamai programmai nomainīt darbvirsmas un slēgšanas "
+"Vai atļaut neidentificējamai lietotnei nomainīt darbvirsmas un slēgšanas "
 "ekrāna fona attēlus?"
 
 #: src/WallpaperDialog.qml:34
@@ -1196,8 +1191,6 @@ msgstr "Neizdevās sākt ekrāna ierakstīšanu"
 #~ "Ievadi pārvalda programma. Lai izslēgtu, spiediet <shortcut>%1</shortcut>."
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Input Capture Requested"
 #~ msgctxt "@title:nofication, set up as in established"
 #~ msgid "Input Capture Set-Up"
 #~ msgstr "Nepieciešama ievades tveršana"
@@ -1211,7 +1204,6 @@ msgstr "Neizdevās sākt ekrāna ierakstīšanu"
 #~ msgstr "„%1“ pieprasīja tvert ievades notikumus"
 
 #, fuzzy
-#~| msgid "Allow restoring on future sessions"
 #~ msgctxt "@option:check"
 #~ msgid "Allow restoring on future sessions"
 #~ msgstr "Atļaut atjaunot nākotnes sesijās"

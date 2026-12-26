@@ -59,7 +59,7 @@ msgstr "Изаберите програм за отварање <filename>%1</fi
 msgctxt ""
 "Find some more apps that can open this content using the Discover app store"
 msgid "Find More in Discover…"
-msgstr "Нађи још у Oткривачу…"
+msgstr "Нађи још у Откривачу…"
 
 #: src/AppChooserDialog.qml:40
 #, kde-format
@@ -1123,29 +1123,3 @@ msgstr "Одбиј"
 #, kde-format
 msgid "Failed to start screencasting"
 msgstr "Не могу да покренем емитовање екрана"
-
-#~ msgctxt "@title:window"
-#~ msgid "Remote Desktop Not Available"
-#~ msgstr "Удаљена површ није доступна"
-
-#~ msgctxt "@info"
-#~ msgid ""
-#~ "The application <application>%1</application> tried to start a remote "
-#~ "desktop session, but remote desktop is not available on this system. "
-#~ "Please ensure you are running a Wayland session with a compatible window "
-#~ "manager such as KWin."
-#~ msgstr ""
-#~ "Програм <application>%1</application> покушао је да покрене сесију "
-#~ "удаљене површи, али удаљена површ није доступна на овом систему. Уверите "
-#~ "се да радите у вејланд сесији са сагласним менаџером прозора, као што је "
-#~ "К‑вин."
-
-#~ msgctxt "@info"
-#~ msgid ""
-#~ "The application <application>%1</application> tried to start a remote "
-#~ "desktop session, but remote desktop is not available in X11 sessions. "
-#~ "Please switch to a Wayland session and try again."
-#~ msgstr ""
-#~ "Програм <application>%1</application> покушао је да покрене сесију "
-#~ "удаљене површи, али удаљена површ није доступна у икс11 сесијама. "
-#~ "Пребаците се на вејланд сесију и покушајте поново."
