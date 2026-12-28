@@ -24,7 +24,7 @@ auto sorted(auto list)
 static auto expectedVirtualKeyboardKeys =
     sorted(QStringList{u"active"_s, u"activeClientSupportsTextInput"_s, u"available"_s, u"visible"_s, u"willShowOnActive"_s});
 static auto expectedTabletmodeKeys = sorted(QStringList{u"enabled"_s, u"available"_s});
-static auto expectedFdoKeys = sorted(QStringList{u"color-scheme"_s, u"accent-color"_s, u"reduced-motion"_s});
+static auto expectedFdoKeys = sorted(QStringList{u"color-scheme"_s, u"accent-color"_s, u"reduced-motion"_s, u"button-placement"_s});
 
 class MockKwinVirtualKeyboard : public QObject
 {
