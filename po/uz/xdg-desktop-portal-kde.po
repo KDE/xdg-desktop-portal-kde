@@ -56,7 +56,7 @@ msgstr "<filename>%1</filename> ni oçiş uçun ilovani tanlang"
 msgctxt ""
 "Find some more apps that can open this content using the Discover app store"
 msgid "Find More in Discover…"
-msgstr "Discoverʼda köproq topiş…"
+msgstr "Discoverda köproq topiş…"
 
 #: src/AppChooserDialog.qml:40
 #, kde-format
