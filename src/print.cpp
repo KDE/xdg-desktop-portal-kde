@@ -311,12 +311,12 @@ uint PrintPortal::Print(const QDBusObjectPath &handle,
             // qCDebug(XdgDesktopPortalKdePrint) << "Executing" << exe << "with arguments" << argList << tempFile.fileName();
             int retValue = KProcess::execute(exe, argList);
 
-            if (retValue <= 0) {
-                qCDebug(XdgDesktopPortalKdePrint) << "Failed to print: running KProcess failed";
+            if (retValue != 0) {
+                qCDebug(XdgDesktopPortalKdePrint) << "Failed to print: running KProcess failed with exit code" << retValue;
                 return PortalResponse::OtherError;
             }
 
-            return retValue;
+            return PortalResponse::Success;
         }
     } else {
         qCDebug(XdgDesktopPortalKdePrint) << "Failed to print: couldn't not read from fd";
