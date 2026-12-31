@@ -403,7 +403,7 @@ uint InputCapturePortal::Disable(const QDBusObjectPath &session_handle, const QS
 
     auto *session = Session::getSession<InputCaptureSession>(session_handle.path());
     if (!session) {
-        qCWarning(XdgDesktopPortalKdeInputCapture) << "Tried to call Enable on non-existing session " << session_handle.path();
+        qCWarning(XdgDesktopPortalKdeInputCapture) << "Tried to call Disable on non-existing session " << session_handle.path();
         return PortalResponse::OtherError;
     }
 
@@ -412,7 +412,7 @@ uint InputCapturePortal::Disable(const QDBusObjectPath &session_handle, const QS
         return PortalResponse::OtherError;
     }
 
-    QDBusReply reply = session->enable();
+    QDBusReply reply = session->disable();
     if (!reply.isValid()) {
         qCWarning(XdgDesktopPortalKdeInputCapture) << "Failed to disable session" << reply.error();
         return PortalResponse::OtherError;
@@ -431,7 +431,7 @@ uint InputCapturePortal::Release(const QDBusObjectPath &session_handle, const QS
 
     auto *session = Session::getSession<InputCaptureSession>(session_handle.path());
     if (!session) {
-        qCWarning(XdgDesktopPortalKdeInputCapture) << "Tried to call Enable on non-existing session " << session_handle.path();
+        qCWarning(XdgDesktopPortalKdeInputCapture) << "Tried to call Release on non-existing session " << session_handle.path();
         return PortalResponse::OtherError;
     }
 
