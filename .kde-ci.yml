@@ -32,6 +32,7 @@ RuntimeDependencies:
 Options:
   require-passing-tests-on: ['@all']
   enable-lsan: True
+  enable-ubsan: true
   cppcheck-arguments:
     - '--enable=warning,style,performance'
     - '--suppress-xml=cppcheck-suppressions.xml'
